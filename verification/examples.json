@@ -1,0 +1,107 @@
+{
+  "two_paths": {
+    "vertices": 9,
+    "edges": 14,
+    "apex": [],
+    "disjoint_pairs": [],
+    "clearing": [],
+    "oriented_cuts": [],
+    "no_separation": true,
+    "slot": {
+      "marked": [
+        6,
+        7
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "result": "linear (2k)"
+  },
+  "second_centre": {
+    "vertices": 9,
+    "edges": 14,
+    "apex": [],
+    "disjoint_pairs": [],
+    "clearing": [
+      [
+        6,
+        8
+      ]
+    ],
+    "oriented_cuts": [
+      {
+        "roots": [
+          6,
+          8
+        ],
+        "common": [
+          2
+        ],
+        "U": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "no_separation": false,
+    "slot": null,
+    "result": "linear (8k)"
+  },
+  "second_star": {
+    "vertices": 9,
+    "edges": 14,
+    "apex": [],
+    "disjoint_pairs": [],
+    "clearing": [
+      [
+        6,
+        8
+      ]
+    ],
+    "oriented_cuts": [
+      {
+        "roots": [
+          6,
+          8
+        ],
+        "common": [
+          2
+        ],
+        "U": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "no_separation": false,
+    "slot": {
+      "marked": [
+        6,
+        7
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "result": "undecided by these tests"
+  }
+}

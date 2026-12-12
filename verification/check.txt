@@ -1,0 +1,2074 @@
+Source checks passed for 76 modules and 320 named public theorems and lemmas.
+$ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Checking git rev-parse HEAD and git status --porcelain --untracked-files=no
+mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible
+77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient
+25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph
+e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets
+c4919189477c3221e6a204008998b0d724f49904
+aesop
+5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq
+fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries
+f5d04a9c4973d401c8c92500711518f7c656f034
+Cli
+02dbd02bc00ec4916e99b04b2245b30200e200d0
+LEAN_PATH consists of a fresh build directory and the package build paths.
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Basic.olean Rainbow/Basic.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Counts.olean Rainbow/Counts.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Spines.olean Rainbow/Spines.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/SpineDegree.olean Rainbow/SpineDegree.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Tips.olean Rainbow/Tips.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Depth.olean Rainbow/Depth.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Concentration.olean Rainbow/Concentration.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/ForkDepth.olean Rainbow/ForkDepth.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/DoubleView.olean Rainbow/DoubleView.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Profiles.olean Rainbow/Profiles.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Selection.olean Rainbow/Selection.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/EmbedDefs.olean Rainbow/EmbedDefs.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/EmbedRings.olean Rainbow/EmbedRings.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Embed.olean Rainbow/Embed.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Trail.olean Rainbow/Trail.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/EmbedGraph.olean Rainbow/EmbedGraph.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Star.olean Rainbow/Star.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Peel.olean Rainbow/Peel.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Return.olean Rainbow/Return.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Harmonic.olean Rainbow/Harmonic.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Delete.olean Rainbow/Delete.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Finite.olean Rainbow/Finite.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperPlan.olean Rainbow/UpperPlan.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperCuts.olean Rainbow/UpperCuts.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperSplit.olean Rainbow/UpperSplit.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperPotential.olean Rainbow/UpperPotential.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperGrowth.olean Rainbow/UpperGrowth.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Upper.olean Rainbow/Upper.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Budget.olean Rainbow/Budget.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Realize.olean Rainbow/Realize.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Threshold.olean Rainbow/Threshold.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Graph.olean Rainbow/Graph.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/AnyBudget.olean Rainbow/AnyBudget.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Simultaneous.olean Rainbow/Simultaneous.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Quota.olean Rainbow/Quota.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/ClearDefs.olean Rainbow/ClearDefs.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/TwoEmbed.olean Rainbow/TwoEmbed.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/ForcePairs.olean Rainbow/ForcePairs.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Saturation.olean Rainbow/Saturation.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Clearing.olean Rainbow/Clearing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Deficit.olean Rainbow/Deficit.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Rectangle.olean Rainbow/Rectangle.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Unequal.olean Rainbow/Unequal.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/RowShares.olean Rainbow/RowShares.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/BookGraph.olean Rainbow/BookGraph.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Packing.olean Rainbow/Packing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Shield.olean Rainbow/Shield.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Charges.olean Rainbow/Charges.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Payments.olean Rainbow/Payments.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Paired.olean Rainbow/Paired.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/PaintRows.olean Rainbow/PaintRows.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Nested.olean Rainbow/Nested.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Criteria.olean Rainbow/Criteria.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/LinearLower.olean Rainbow/LinearLower.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Ordered.olean Rainbow/Ordered.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Forcing.olean Rainbow/Forcing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/DeficitTest.olean Rainbow/DeficitTest.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Boundary.olean Rainbow/Boundary.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Reverse.olean Rainbow/Reverse.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Bridge.olean Rainbow/Bridge.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Branches.olean Rainbow/Branches.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Roots.olean Rainbow/Roots.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Classification.olean Rainbow/Classification.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/ReturnCut.olean Rainbow/ReturnCut.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Maxima.olean Rainbow/Maxima.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Gluing.olean Rainbow/Gluing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Slot.olean Rainbow/Slot.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/GlueSlot.olean Rainbow/GlueSlot.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Example.olean Rainbow/Example.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Mirror.olean Rainbow/Mirror.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Staircase.olean Rainbow/Staircase.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Sync.olean Rainbow/Sync.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/BridgeCase.olean Rainbow/BridgeCase.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Blocks.olean Rainbow/Blocks.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Variants.olean Rainbow/Variants.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow.olean Rainbow.lean
+PASS fresh compilation
+$ lean -j1 -DwarningAsError=true Audit.lean
+def Rainbow.pairs.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} →
+    [inst : DecidableEq V] → [inst : DecidableEq C] → (V → V → C) → Finset V → Finset C → Finset (V × V) :=
+fun {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V) (B : Finset C) =>
+  {p ∈ S ×ˢ S | p.1 ≠ p.2 ∧ c p.1 p.2 ∈ B}
+def Rainbow.mass.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} → [inst : DecidableEq V] → [inst : DecidableEq C] → (V → V → C) → Finset V → Finset C → ℕ :=
+fun {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V) (B : Finset C) =>
+  (Rainbow.pairs c S B).card
+structure Rainbow.Caps.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C)
+  (S : Finset V) (B : Finset C) (b A : ℕ) : Prop
+number of parameters: 9
+fields:
+  Rainbow.Caps.sym : ∀ (x y : V), c x y = c y x
+  Rainbow.Caps.pos : 1 ≤ b
+  Rainbow.Caps.sq : A ≤ b ^ 2
+  Rainbow.Caps.all : ∀ (i : C), Rainbow.mass c S {i} ≤ 2 * A
+  Rainbow.Caps.small : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * b
+constructor:
+  Rainbow.Caps.mk.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+    {S : Finset V} {B : Finset C} {b A : ℕ} (sym : ∀ (x y : V), c x y = c y x) (pos : 1 ≤ b) (sq : A ≤ b ^ 2)
+    (all : ∀ (i : C), Rainbow.mass c S {i} ≤ 2 * A) (small : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * b) :
+    Rainbow.Caps c S B b A
+def Rainbow.Graph.Copy.{u_1, u_2, u_3} : {W : Type u_1} →
+  {V : Type u_2} → {C : Type u_3} → (V → V → C) → Finset W → (W → W → Prop) → Prop :=
+fun {W : Type u_1} {V : Type u_2} {C : Type u_3} (c : V → V → C) (X : Finset W) (G : W → W → Prop) =>
+  ∃ (f : W → V),
+    Set.InjOn f ↑X ∧
+      ∀ x ∈ X, ∀ y ∈ X, G x y → ∀ u ∈ X, ∀ v ∈ X, G u v → c (f x) (f y) = c (f u) (f v) → x = u ∧ y = v ∨ x = v ∧ y = u
+def Rainbow.Graph.Universal.{u_1} : {W : Type u_1} → Finset W → (W → W → Prop) → ℕ → ℕ → Prop :=
+fun {W : Type u_1} (X : Finset W) (G : W → W → Prop) (k N : ℕ) =>
+  ∀ n ≥ N,
+    ∀ (w : Fin k → ℕ),
+      ∑ i : Fin k, w i = n.choose 2 →
+        ∃ (c : Fin n → Fin n → Fin k),
+          (∀ (x y : Fin n), c x y = c y x) ∧
+            (∀ (i : Fin k), Rainbow.mass c Finset.univ {i} = 2 * w i) ∧ ¬Rainbow.Graph.Copy c X G
+def Rainbow.Matches : {k n : ℕ} → (Fin k → ℕ) → (Fin n → Fin n → Fin k) → Prop :=
+fun {k n : ℕ} (w : Fin k → ℕ) (c : Fin n → Fin n → Fin k) =>
+  (∀ (x y : Fin n), c x y = c y x) ∧ ∀ (i : Fin k), Rainbow.mass c Finset.univ {i} = 2 * w i
+def Rainbow.Graph.HasCycle.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (X : Finset W) => ∃ (l : ℕ) (a : ℕ → W), Rainbow.Graph.Circuit G X a l
+def Rainbow.Graph.Circuit.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → (ℕ → W) → ℕ → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (X : Finset W) (a : ℕ → W) (l : ℕ) =>
+  3 ≤ l ∧ a l = a 0 ∧ Set.InjOn a ↑(Finset.range l) ∧ ∀ i < l, a i ∈ X ∧ G (a i) (a (i + 1))
+def Rainbow.Graph.twiceEdges.{u_1} : {W : Type u_1} → (G : W → W → Prop) → [inst : DecidableRel G] → Finset W → ℕ :=
+fun {W : Type u_1} (G : W → W → Prop) [DecidableRel G] (X : Finset W) => ∑ x ∈ X, (Finset.filter (G x) X).card
+def Rainbow.Graph.OrderedSplit.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → Finset W → (W → W → Prop) → Prop :=
+fun {W : Type u_1} [DecidableEq W] (X : Finset W) (G : W → W → Prop) =>
+  ∃ L ⊆ X,
+    ¬Rainbow.Graph.HasCycle G L ∧
+      ¬Rainbow.Graph.HasCycle G (X \ L) ∧
+        ∀ T ⊆ L,
+          T.Nonempty →
+            ∃ x ∈ T,
+              (∀ a ∈ T, ∀ b ∈ T, G x a → G x b → a = b) ∧
+                ∀ a ∈ T ∪ X \ L, ∀ b ∈ T ∪ X \ L, ∀ d ∈ T ∪ X \ L, G x a → G x b → G x d → a = b ∨ a = d ∨ b = d
+def Rainbow.Graph.DegeneracyTwo.{u_1} : {W : Type u_1} →
+  (G : W → W → Prop) → [inst : DecidableRel G] → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) [DecidableRel G] (X : Finset W) =>
+  (∀ T ⊆ X, T.Nonempty → ∃ x ∈ T, (Finset.filter (G x) T).card ≤ 2) ∧
+    ∃ T ⊆ X, T.Nonempty ∧ ∀ x ∈ T, 2 ≤ (Finset.filter (G x) T).card
+def Rainbow.scale : ℕ → ℝ :=
+fun (k : ℕ) => √(↑k ^ 3 / Real.log ↑k)
+def Rainbow.Cone.Centre.{u_1} : {W : Type u_1} → Finset W → (W → W → Prop) → W → Prop :=
+fun {W : Type u_1} (X : Finset W) (G : W → W → Prop) (u : W) => u ∈ X ∧ ∀ v ∈ X, v ≠ u → G u v
+structure Rainbow.Cone.Pattern.{u_1} {W : Type u_1} (X : Finset W) (G : W → W → Prop) (r : W → ℕ) (M : W → W → Prop) :
+  Prop
+number of parameters: 5
+fields:
+  Rainbow.Cone.Pattern.nested : ∀ (a b z : W), r a ≤ r b → M a z → M b z
+  Rainbow.Cone.Pattern.split : ∀ x ∈ X,
+      ∀ y ∈ X,
+        ∀ z ∈ X, r x ≤ r y → r x ≤ r z → G x y → G x z → y ≠ z → (∀ (w : W), ¬M w x) ∧ (M x y ∧ ¬M x z ∨ M x z ∧ ¬M x y)
+constructor:
+  Rainbow.Cone.Pattern.mk.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {r : W → ℕ} {M : W → W → Prop}
+    (nested : ∀ (a b z : W), r a ≤ r b → M a z → M b z)
+    (split :
+      ∀ x ∈ X,
+        ∀ y ∈ X,
+          ∀ z ∈ X,
+            r x ≤ r y → r x ≤ r z → G x y → G x z → y ≠ z → (∀ (w : W), ¬M w x) ∧ (M x y ∧ ¬M x z ∨ M x z ∧ ¬M x y)) :
+    Rainbow.Cone.Pattern X G r M
+def Rainbow.Cone.Linear.{u_1} : {W : Type u_1} → Finset W → (W → W → Prop) → Prop :=
+fun {W : Type u_1} (X : Finset W) (G : W → W → Prop) =>
+  ∃ (D : ℕ),
+    0 < D ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop, ∃ (N : ℕ), IsLeast {n : ℕ | Rainbow.Graph.Universal X G k n} N ∧ k ≤ D * N ∧ N ≤ 2 * k
+def Rainbow.Canopy.Light.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} → [inst : DecidableEq V] → [inst : DecidableEq C] → (V → V → C) → Finset V → ℕ → V → V → Prop :=
+fun {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V) (m : ℕ) (x y : V) =>
+  x ≠ y ∧ (Rainbow.nbr c S {c x y} x).card ≤ m
+def Rainbow.Defect.TriangleFree.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (S : Finset W) => ∀ x ∈ S, ∀ y ∈ S, ∀ z ∈ S, G x y → G x z → G y z → False
+def Rainbow.Defect.ThinRest.{u_1} : {W : Type u_1} →
+  [inst : DecidableEq W] → (W → W → Prop) → Finset W → W → W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (S : Finset W) (a b : W) =>
+  ∀ T ⊆ (S.erase a).erase b, T.Nonempty → ∃ x ∈ T, ∀ y ∈ T, ∀ z ∈ T, G x y → G x z → y = z
+def Rainbow.Defect.Leaves.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (S : Finset W) =>
+  ∀ T ⊆ S, T.Nonempty → ∃ x ∈ T, ∀ u ∈ T, ∀ v ∈ T, G x u → G x v → u = v
+def Rainbow.Defect.charged.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Finset W → Finset W :=
+fun {W : Type u_1} (G : W → W → Prop) (T Z : Finset W) => {x ∈ T | x ∈ Z ∨ ∀ y ∈ T, G x y → y ∉ Z}
+structure Rainbow.Defect.Account.{u_1} {W : Type u_1} [DecidableEq W] (G : W → W → Prop) [DecidableRel G]
+  (S Z : Finset W) : Prop
+number of parameters: 6
+fields:
+  Rainbow.Defect.Account.rest : Rainbow.Defect.Leaves G (S \ Z)
+  Rainbow.Defect.Account.side : Rainbow.Defect.Leaves G (S ∩ Z)
+  Rainbow.Defect.Account.width : Rainbow.Graph.twiceEdges G S + 2 * (S ∩ Z).card + 4 ≤ 4 * S.card
+  Rainbow.Defect.Account.local_bound : ∀ T ⊆ S,
+      T.Nonempty → Rainbow.Graph.twiceEdges G T + 2 * (Rainbow.Defect.charged G T Z).card + 2 ≤ 4 * T.card
+  Rainbow.Defect.Account.total : 2 * S.card ≤ Rainbow.Graph.twiceEdges G S →
+      Rainbow.Graph.twiceEdges G S + 2 * (Rainbow.Defect.charged G S Z).card + 4 ≤ 4 * S.card
+constructor:
+  Rainbow.Defect.Account.mk.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {S Z : Finset W}
+    (rest : Rainbow.Defect.Leaves G (S \ Z)) (side : Rainbow.Defect.Leaves G (S ∩ Z))
+    (width : Rainbow.Graph.twiceEdges G S + 2 * (S ∩ Z).card + 4 ≤ 4 * S.card)
+    (local_bound :
+      ∀ T ⊆ S, T.Nonempty → Rainbow.Graph.twiceEdges G T + 2 * (Rainbow.Defect.charged G T Z).card + 2 ≤ 4 * T.card)
+    (total :
+      2 * S.card ≤ Rainbow.Graph.twiceEdges G S →
+        Rainbow.Graph.twiceEdges G S + 2 * (Rainbow.Defect.charged G S Z).card + 4 ≤ 4 * S.card) :
+    Rainbow.Defect.Account G S Z
+def Rainbow.Defect.NestedCuts.{u_1} : {W : Type u_1} →
+  [inst : DecidableEq W] → (G : W → W → Prop) → [inst : DecidableRel G] → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) [DecidableRel G] (X : Finset W) =>
+  ∃ (R : Finset W → Finset W),
+    (∀ (S : Finset W), R S ⊆ X) ∧
+      Monotone R ∧ (∀ (S T : Finset W), R S ⊆ R T ∨ R T ⊆ R S) ∧ ∀ S ⊆ X, 2 ≤ S.card → Rainbow.Defect.Account G S (R S)
+def Rainbow.Defect.Reach.{u_1, u_2} : {V : Type u_1} → {C : Type u_2} → (V → V → C) → ℕ → V → V → ℕ → V → Prop :=
+fun {V : Type u_1} {C : Type u_2} (c : V → V → C) (d : ℕ) (x z : V) =>
+  Nat.rec (motive := fun (x : ℕ) => V → Prop) (fun (y : V) => x ≠ y ∧ z ≠ y) fun (x_1 : ℕ) (prev : V → Prop) (y : V) =>
+    (x ≠ y ∧ z ≠ y) ∧
+      ∀ (a : V),
+        a = x ∨ a = z → ∀ (F : Finset C), F.card ≤ d → ∃ (u : V), prev u ∧ y ≠ u ∧ c a u ≠ c y u ∧ c a u ∉ F ∧ c y u ∉ F
+def Rainbow.Defect.Supply.{u_1, u_2} : {V : Type u_1} → {C : Type u_2} → (V → V → C) → ℕ → V → V → Prop :=
+fun {V : Type u_1} {C : Type u_2} (c : V → V → C) (d : ℕ) (x z : V) =>
+  ∀ (a : V),
+    a = x ∨ a = z → ∀ (F : Finset C), F.card ≤ d → ∃ (u : V), Rainbow.Defect.Reach c d x z (d + 1) u ∧ c a u ∉ F
+def Rainbow.Defect.Views.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} →
+    [inst : DecidableEq V] → [inst : DecidableEq C] → (V → V → C) → Finset V → Finset V → ℕ → V → V → V → V → Prop :=
+fun {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S Y : Finset V) (m : ℕ)
+    (x z v w : V) =>
+  (∀ (a : V), a = x ∨ a = z → ∀ y ∈ Y, Rainbow.Canopy.Light c S m a y) ∧
+    (∀ (a : V), a = v ∨ a = w → ∀ y ∈ Y, Rainbow.Canopy.Light c S m a y) ∧
+      ∀ (a : V), a = x ∨ a = z → ∀ (p : V), p = v ∨ p = w → ∀ y ∈ Y, c a y ≠ c p y
+def Rainbow.Defect.loss : ℕ → ℕ :=
+fun (d : ℕ) => (d + 2) ^ 2 * (10 * d + 2)
+def Rainbow.Defect.Incoming.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} →
+    [inst : DecidableEq V] → [inst : DecidableEq C] → (V → V → C) → Finset V → ℕ → Finset C → V → V → Prop :=
+fun {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V) (m : ℕ) (B : Finset C)
+    (y x : V) =>
+  Rainbow.Canopy.Light c S m x y ∧ c x y ∈ B
+def Rainbow.Defect.Diverse.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} →
+    [inst : DecidableEq V] → [inst : DecidableEq C] → (V → V → C) → Finset V → ℕ → ℕ → Finset C → V → Prop :=
+fun {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V) (m h : ℕ)
+    (B : Finset C) (y : V) =>
+  6 * h ≤ Rainbow.Book.count S (Rainbow.Defect.Incoming c S m B y) ∧
+    ∀ i ∈ B, 2 * h ≤ Rainbow.Book.count S fun (x : V) => Rainbow.Canopy.Light c S m x y ∧ c x y ≠ i
+def Rainbow.Defect.powerScale : ℕ → ℝ :=
+fun (k : ℕ) => ↑k ^ (23 / 22)
+def Rainbow.Defect.TwoRoots.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (S : Finset W) =>
+  ∃ a ∈ S, ∃ b ∈ S, a ≠ b ∧ (∀ x ∈ S, G x a → G x b → False) ∧ Rainbow.Defect.ThinRest G S a b
+def Rainbow.Defect.Clears.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (S : Finset W) =>
+  ∃ a ∈ S, ∃ b ∈ S, G a b ∧ Rainbow.Defect.ThinRest G S a b
+def Rainbow.Defect.LinearGrowth.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (S : Finset W) =>
+  ∃ (D : ℕ),
+    0 < D ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop, ∃ (N : ℕ), IsLeast {n : ℕ | Rainbow.Graph.Universal S G k n} N ∧ k ≤ D * N ∧ N ≤ D * k
+def Rainbow.Defect.Gap.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (S : Finset W) =>
+  ∃ (L : ℕ),
+    0 < L ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ),
+          IsLeast {n : ℕ | Rainbow.Graph.Universal S G k n} N ∧
+            Rainbow.Defect.powerScale k < ↑L * ↑N ∧ ↑N ≤ 801 * Rainbow.scale k
+def Rainbow.Defect.Superlinear.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (S : Finset W) =>
+  ∀ (D : ℕ), ∀ᶠ (k : ℕ) in Filter.atTop, ∃ (N : ℕ), IsLeast {n : ℕ | Rainbow.Graph.Universal S G k n} N ∧ D * k < N
+def Rainbow.Joint.Slot.{u_1} : {W : Type u_1} → Finset W → (W → W → Prop) → (W → Bool) → (W → ℕ) → Prop :=
+fun {W : Type u_1} (X : Finset W) (G : W → W → Prop) (s : W → Bool) (r : W → ℕ) =>
+  ∀ x ∈ X, ∀ y ∈ X, ∀ z ∈ X, G x y → G x z → r x ≤ r y → r x ≤ r z → (s x && s y) = (s x && s z) → y = z
+def Rainbow.Joint.Sync.{u_1, u_2} : {V : Type u_1} →
+  {C : Type u_2} → (V → V → C) → (V → Bool) → (V → ℕ) → (V → C) → (V → C) → Prop :=
+fun {V : Type u_1} {C : Type u_2} (c : V → V → C) (s : V → Bool) (r : V → ℕ) (p q : V → C) =>
+  ∀ (x y : V), r x ≤ r y → c x y = if (s x && s y) = true then q x else p x
+def Rainbow.Overlap.Apex.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) => ∃ a ∈ X, Rainbow.Defect.Leaves G (X.erase a)
+def Rainbow.Overlap.Bridge.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → W → W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) (a b : W) =>
+  G a b ∧ ∃ A ⊆ X, a ∈ A ∧ b ∈ X \ A ∧ ∀ x ∈ A, ∀ y ∈ X \ A, G x y → x = a ∧ y = b
+structure Rainbow.Overlap.Back.{u_1} {W : Type u_1} (X : Finset W) (G : W → W → Prop) (r : W → ℕ) (M : W → W → Prop) :
+  Prop
+number of parameters: 5
+parents:
+  Rainbow.Overlap.Back.toPattern : Rainbow.Cone.Pattern X G r M
+fields:
+  Rainbow.Cone.Pattern.nested : ∀ (a b z : W), r a ≤ r b → M a z → M b z
+  Rainbow.Cone.Pattern.split : ∀ x ∈ X,
+      ∀ y ∈ X,
+        ∀ z ∈ X, r x ≤ r y → r x ≤ r z → G x y → G x z → y ≠ z → (∀ (w : W), ¬M w x) ∧ (M x y ∧ ¬M x z ∨ M x z ∧ ¬M x y)
+  Rainbow.Overlap.Back.finalSeg : ∀ (x u v : W), M x u → ¬M x v → r v < r u
+constructor:
+  Rainbow.Overlap.Back.mk.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {r : W → ℕ} {M : W → W → Prop}
+    (toPattern : Rainbow.Cone.Pattern X G r M) (finalSeg : ∀ (x u v : W), M x u → ¬M x v → r v < r u) :
+    Rainbow.Overlap.Back X G r M
+field notation resolution order:
+  Rainbow.Overlap.Back, Rainbow.Cone.Pattern
+structure Rainbow.Overlap.Branches.{u_1} {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (T : Finset W) (a b : W)
+  (U : Finset W) : Prop
+number of parameters: 7
+fields:
+  Rainbow.Overlap.Branches.sub : U ⊆ T
+  Rainbow.Overlap.Branches.outside : (T \ U).Nonempty
+  Rainbow.Overlap.Branches.closed : ∀ i ∈ U, ∀ j ∈ T, G i j → j ∈ U
+  Rainbow.Overlap.Branches.cover : ∀ i ∈ T, G i a ∨ G i b
+  Rainbow.Overlap.Branches.joint : ∀ i ∈ T, G i a → G i b → i ∈ U
+  Rainbow.Overlap.Branches.side : ∀ i ∈ U, G i a
+  Rainbow.Overlap.Branches.forest : Rainbow.Defect.Leaves G (insert b U)
+constructor:
+  Rainbow.Overlap.Branches.mk.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {T : Finset W} {a b : W}
+    {U : Finset W} (sub : U ⊆ T) (outside : (T \ U).Nonempty) (closed : ∀ i ∈ U, ∀ j ∈ T, G i j → j ∈ U)
+    (cover : ∀ i ∈ T, G i a ∨ G i b) (joint : ∀ i ∈ T, G i a → G i b → i ∈ U) (side : ∀ i ∈ U, G i a)
+    (forest : Rainbow.Defect.Leaves G (insert b U)) : Rainbow.Overlap.Branches G T a b U
+def Rainbow.Overlap.RootCut.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) =>
+  ∃ a ∈ X,
+    ∃ b ∈ X,
+      G a b ∧ Rainbow.Defect.ThinRest G X a b ∧ ∃ (U : Finset W), Rainbow.Overlap.Branches G ((X.erase a).erase b) a b U
+structure Rainbow.Overlap.Peak.{u_1} {W : Type u_1} (G M : W → W → Prop) (r : W → ℕ) (X : Finset W) (t a b : W) : Prop
+number of parameters: 8
+fields:
+  Rainbow.Overlap.Peak.back : Rainbow.Overlap.Back X G r M
+  Rainbow.Overlap.Peak.ha : a ∈ X
+  Rainbow.Overlap.Peak.hb : b ∈ X
+  Rainbow.Overlap.Peak.ne : a ≠ b
+  Rainbow.Overlap.Peak.order : r b ≤ r a
+  Rainbow.Overlap.Peak.marks : ∀ v ∈ X, M t v ↔ v = a ∨ v = b
+  Rainbow.Overlap.Peak.latest : ∀ y ∈ X, ∀ i ∈ X, ∀ j ∈ X, r y ≤ r i → r y ≤ r j → G y i → G y j → i ≠ j → r y ≤ r t
+constructor:
+  Rainbow.Overlap.Peak.mk.{u_1} {W : Type u_1} {G M : W → W → Prop} {r : W → ℕ} {X : Finset W} {t a b : W}
+    (back : Rainbow.Overlap.Back X G r M) (ha : a ∈ X) (hb : b ∈ X) (ne : a ≠ b) (order : r b ≤ r a)
+    (marks : ∀ v ∈ X, M t v ↔ v = a ∨ v = b)
+    (latest : ∀ y ∈ X, ∀ i ∈ X, ∀ j ∈ X, r y ≤ r i → r y ≤ r j → G y i → G y j → i ≠ j → r y ≤ r t) :
+    Rainbow.Overlap.Peak G M r X t a b
+def Rainbow.Overlap.OverlapCut.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) =>
+  ∃ a ∈ X,
+    ∃ b ∈ X,
+      G a b ∧
+        Rainbow.Defect.ThinRest G X a b ∧
+          (∃ i ∈ X, G i a ∧ G i b) ∧ ∃ (U : Finset W), Rainbow.Overlap.Branches G ((X.erase a).erase b) a b U
+def Rainbow.Overlap.Positive.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) =>
+  Rainbow.Overlap.Apex G X ∨ Rainbow.Defect.TwoRoots G X
+def Rainbow.Overlap.Decides.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Prop → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (X : Finset W) (test : Prop) =>
+  (Rainbow.Defect.LinearGrowth G X ↔ ¬test) ∧ (Rainbow.Defect.Superlinear G X ↔ test) ∧ (Rainbow.Defect.Gap G X ↔ test)
+def Rainbow.Overlap.NoSeparation.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) =>
+  ∀ a ∈ X,
+    ∀ b ∈ X,
+      G a b →
+        Rainbow.Defect.ThinRest G X a b → (∃ i ∈ X, G i a ∧ G i b) → Rainbow.Graph.Connected G ((X.erase a).erase b)
+def Rainbow.Overlap.SimpleTest.{u_1} : {W : Type u_1} → [inst : DecidableEq W] → (W → W → Prop) → Finset W → Prop :=
+fun {W : Type u_1} [DecidableEq W] (G : W → W → Prop) (X : Finset W) =>
+  Rainbow.Overlap.Apex G X ∨ ∃ a ∈ X, ∃ b ∈ X, G a b ∧ Rainbow.Defect.ThinRest G X a b ∧ ∀ i ∈ X, G i a → G i b → False
+def Rainbow.Overlap.Highest.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Finset W → (W → ℕ) → W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (X S : Finset W) (r : W → ℕ) (a : W) =>
+  Rainbow.Cone.Centre S G a ∧ ∀ i ∈ S, i ≠ a → r i < r a ∧ ∀ j ∈ X, G i j → j ≠ a → r j < r a
+def Rainbow.Overlap.Maxima.{u_1} : {W : Type u_1} → (G : W → W → Prop) → [inst : DecidableRel G] → Finset W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) [DecidableRel G] (X : Finset W) =>
+  ∃ (r : W → ℕ),
+    ∀ S ⊆ X, 3 ≤ S.card → 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 → ∃ (a : W), Rainbow.Overlap.Highest G X S r a
+def Rainbow.Overlap.Mixed.{u_1} : {W : Type u_1} → (W → W → Prop) → Finset W → Finset W → W → Prop :=
+fun {W : Type u_1} (G : W → W → Prop) (A B : Finset W) (c : W) =>
+  (Rainbow.Cone.Centre A G c ∨ Rainbow.Cone.Centre B G c) ∧
+    ¬(Rainbow.Cone.Centre A G c ∧ Rainbow.Cone.Centre B G c) ∧
+      (∃ (a : W), Rainbow.Cone.Centre A G a ∧ a ≠ c) ∧ ∃ (b : W), Rainbow.Cone.Centre B G b ∧ b ≠ c
+def Rainbow.Overlap.Example.arc : Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop :=
+fun (x y : Rainbow.Overlap.Example.V) =>
+  (↑x = 0 ∨ ↑x = 1 ∨ ↑x = 3 ∨ ↑x = 4) ∧ ↑y = ↑x + 1 ∨
+    (↑x = 2 ∨ ↑x = 5 ∨ ↑x = 6 ∨ ↑x = 7) ∧ ↑y = 8 ∨ ↑x < 3 ∧ ↑y = 6 ∨ 3 ≤ ↑x ∧ ↑x < 6 ∧ ↑y = 7
+def Rainbow.Overlap.Example.G : Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop :=
+fun (x y : Rainbow.Overlap.Example.V) => Rainbow.Overlap.Example.arc x y ∨ Rainbow.Overlap.Example.arc y x
+def Rainbow.Overlap.Example.A : Finset Rainbow.Overlap.Example.V :=
+{0, 1, 2, 6, 8}
+def Rainbow.Overlap.Example.B : Finset Rainbow.Overlap.Example.V :=
+{3, 4, 5, 7, 8}
+def Rainbow.Overlap.Example.X : Finset Rainbow.Overlap.Example.V :=
+Rainbow.Overlap.Example.A ∪ Rainbow.Overlap.Example.B
+def Rainbow.Overlap.Example.side : Rainbow.Overlap.Example.V → Bool :=
+fun (i : Rainbow.Overlap.Example.V) => decide (↑i ≠ 6 ∧ ↑i ≠ 7)
+def Rainbow.Overlap.Variants.arc : Bool → Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop :=
+fun (star : Bool) (x y : Rainbow.Overlap.Example.V) =>
+  (↑x = 0 ∨ ↑x = 1) ∧ ↑y = ↑x + 1 ∨
+    (↑x = 2 ∨ ↑x = 6 ∨ x = 3 ∨ x = 4 ∨ x = 5 ∨ x = 7) ∧ ↑y = 8 ∨
+      ↑x < 3 ∧ ↑y = 6 ∨ 3 ≤ ↑x ∧ ↑x < 6 ∧ if star = true then y = 7 else if x = 5 then y = 7 else ↑y = ↑x + 1
+def Rainbow.Overlap.Variants.G : Bool → Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop :=
+fun (s : Bool) (x y : Rainbow.Overlap.Example.V) =>
+  Rainbow.Overlap.Variants.arc s x y ∨ Rainbow.Overlap.Variants.arc s y x
+Rainbow.mem_pairs.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {x y : V} : (x, y) ∈ Rainbow.pairs c S B ↔ x ∈ S ∧ y ∈ S ∧ x ≠ y ∧ c x y ∈ B
+'Rainbow.mem_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mem_nbr.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {S : Finset V}
+  {B : Finset C} {x y : V} : y ∈ Rainbow.nbr c S B x ↔ y ∈ S ∧ x ≠ y ∧ c x y ∈ B
+'Rainbow.mem_nbr' depends on axioms: [propext, Quot.sound]
+Rainbow.mass_mono.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B F : Finset C} (hT : T ⊆ S) (hF : F ⊆ B) : Rainbow.mass c T F ≤ Rainbow.mass c S B
+'Rainbow.mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Caps.sub.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B F : Finset C} {b A : ℕ} (H : Rainbow.Caps c S B b A) (hT : T ⊆ S) (hF : F ⊆ B) :
+  Rainbow.Caps c T F b A
+'Rainbow.Caps.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mass_sum.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V)
+  (B : Finset C) : Rainbow.mass c S B = ∑ i ∈ B, Rainbow.mass c S {i}
+'Rainbow.mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mass_le.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V)
+  (B : Finset C) : Rainbow.mass c S B ≤ S.card ^ 2
+'Rainbow.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mass_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C)
+  (S : Finset V) (B : Finset C) (d : ℕ) (H : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * d) :
+  Rainbow.mass c S B ≤ B.card * (2 * d)
+'Rainbow.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mass_rows.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C)
+  (S : Finset V) (B : Finset C) : Rainbow.mass c S B = ∑ x ∈ S, (Rainbow.nbr c S B x).card
+'Rainbow.mass_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.across.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S X Y : Finset V} (hs : ∀ (x y : V), c x y = c y x) (hX : X ⊆ S) (hY : Y ⊆ S) (hd : Disjoint X Y) (B : Finset C) :
+  2 * ∑ x ∈ X, (Rainbow.nbr c Y B x).card ≤ Rainbow.mass c S B
+'Rainbow.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.degree_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {b : ℕ} (hs : ∀ (x y : V), c x y = c y x) {x : V} (hx : x ∈ S) {i : C}
+  (hi : Rainbow.mass c S {i} ≤ 2 * b) : (Rainbow.nbr c S {i} x).card ≤ b
+'Rainbow.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mass_drop.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} (hs : ∀ (x y : V), c x y = c y x) (B : Finset C) (hT : T ⊆ S) :
+  Rainbow.mass c S B ≤ Rainbow.mass c T B + 2 * ∑ x ∈ S \ T, (Rainbow.nbr c S B x).card
+'Rainbow.mass_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.remove_loss.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A : ℕ} (H : Rainbow.Caps c S B b A) (T : Finset V) (ht : T ⊆ S) (D : Finset V)
+  (F : Finset C) : Rainbow.mass c T B ≤ Rainbow.mass c (T \ D) (B \ F) + 2 * D.card * S.card + 2 * F.card * b
+'Rainbow.remove_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.mem_sel.{u_3} {I : Type u_3} {U : Finset I} {f : I → Prop} {x : I} : x ∈ Rainbow.Book.sel U f ↔ x ∈ U ∧ f x
+'Rainbow.Book.mem_sel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.all_count.{u_3} {I : Type u_3} (U : Finset I) {f : I → Prop} (h : ∀ i ∈ U, f i) :
+  Rainbow.Book.count U f = U.card
+'Rainbow.Book.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.smaller.{u_3} {I : Type u_3} {U : Finset I} {f g : I → Prop} (h : ∀ i ∈ U, f i → g i) :
+  Rainbow.Book.count U f ≤ Rainbow.Book.count U g
+'Rainbow.Book.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.split_count.{u_3} {I : Type u_3} {U : Finset I} (f g : I → Prop) (h : ∀ i ∈ U, f i ∨ g i) :
+  U.card ≤ Rainbow.Book.count U f + Rainbow.Book.count U g
+'Rainbow.Book.split_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.swap_count.{u_3, u_4} {I : Type u_3} {J : Type u_4} (U : Finset I) (Z : Finset J) (f : I → J → Prop) :
+  ∑ i ∈ U, Rainbow.Book.count Z (f i) = ∑ j ∈ Z, Rainbow.Book.count U fun (i : I) => f i j
+'Rainbow.Book.swap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.times.{u_3} {I : Type u_3} (U : Finset I) (d : ℕ) {f : I → ℕ} (h : ∀ i ∈ U, f i ≤ d) :
+  ∑ i ∈ U, f i ≤ U.card * d
+'Rainbow.Book.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.below.{u_3} {I : Type u_3} (U : Finset I) (d : ℕ) {f : I → ℕ} (h : ∀ i ∈ U, d ≤ f i) :
+  U.card * d ≤ ∑ i ∈ U, f i
+'Rainbow.Book.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.by_label.{u_3, u_4} {I : Type u_3} {J : Type u_4} [DecidableEq J] (U : Finset I) (F : Finset J)
+  (p : I → Prop) (r : I → J) (d : ℕ) (hit : ∀ i ∈ U, p i → r i ∈ F)
+  (cap : ∀ j ∈ F, (Rainbow.Book.count U fun (i : I) => p i ∧ r i = j) ≤ d) : Rainbow.Book.count U p ≤ F.card * d
+'Rainbow.Book.by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.freq_sum.{u_2, u_3} {C : Type u_2} [DecidableEq C] {q : ℕ} {I : Type u_3} (U : Finset I) (D : I → Finset C)
+  (F : Finset C) (cap : ∀ i ∈ U, (D i).card ≤ q) : (∑ j ∈ F, Rainbow.Book.count U fun (i : I) => j ∈ D i) ≤ U.card * q
+'Rainbow.Book.freq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.mem_pop.{u_2, u_3} {C : Type u_2} [DecidableEq C] {I : Type u_3} {U : Finset I} {D : I → Finset C} {a : ℕ}
+  {j : C} : j ∈ Rainbow.Book.popular U D a ↔ a < Rainbow.Book.count U fun (i : I) => j ∈ D i
+'Rainbow.Book.mem_pop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.pop_bound.{u_2, u_3} {C : Type u_2} [DecidableEq C] {q : ℕ} {I : Type u_3} (U : Finset I)
+  (D : I → Finset C) (a : ℕ) (cap : ∀ i ∈ U, (D i).card ≤ q) : (Rainbow.Book.popular U D a).card * (a + 1) ≤ U.card * q
+'Rainbow.Book.pop_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.total_rows.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} (sub : T ⊆ S) (sub' : W ⊆ S) (F : Finset C) :
+  ∑ v ∈ W, (Rainbow.nbr c T F v).card ≤ Rainbow.mass c S F
+'Rainbow.Book.total_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.both.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B : Finset C} {A q s : ℕ} (sub : T ⊆ S) (D : V → Finset C)
+  (small : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * A) (short : ∀ x ∈ T, (D x).card ≤ q) (hs : A ≤ s * s) :
+  (∑ x ∈ T, Rainbow.Book.count T fun (y : V) => x ≠ y ∧ c x y ∈ B ∧ c x y ∈ D x ∧ c x y ∈ D y) ≤ 3 * T.card * q * s
+'Rainbow.Book.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.count_same.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  (sym : ∀ (x y : V), c x y = c y x) (T : Finset V) (x : V) :
+  (∑ y ∈ T, Rainbow.Book.count T fun (z : V) => y ≠ z ∧ c x z = c y z) = ∑ z ∈ T, (Rainbow.nbr c T {c x z} z).card
+'Rainbow.Book.count_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.row_palette.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {T : Finset V} {b : ℕ} {x : V} {F : Finset C} (cap : ∀ i ∈ F, (Rainbow.nbr c T {i} x).card ≤ b) :
+  (Rainbow.nbr c T F x).card ≤ F.card * b
+'Rainbow.Book.row_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.few_light.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q s : ℕ} (sym : ∀ (x y : V), c x y = c y x) (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S)
+  (light : ∀ x ∈ T, ∀ (i : C), (Rainbow.nbr c T {i} x).card ≤ s) : T.card ≤ 2 + (2 * q + 1) * s
+'Rainbow.Book.few_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.small_row.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q : ℕ} {x : V} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Book.Cover c S q) (hx : x ∈ S) : (Rainbow.nbr c S B x).card ≤ (5 * q + 4) * b
+'Rainbow.Book.small_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.bright_size.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q : ℕ} (sym : ∀ (x y : V), c x y = c y x) (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S) (a : ℕ) :
+  T.card ≤ (Rainbow.Book.Bright c T a).card + (2 + (2 * q + 1) * (10 * a))
+'Rainbow.Book.bright_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.cap_many.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A m : ℕ} (H : Rainbow.Caps c S B b A) (sub : T ⊆ S) (sub' : W ⊆ S) (i : C)
+  (h : ∀ v ∈ W, m ≤ (Rainbow.nbr c T {i} v).card) : W.card * m ≤ 2 * A
+'Rainbow.Book.cap_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.star_fiber.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A s : ℕ} {r : V → C} {a : ℕ} (H : Rainbow.Caps c S B b A) (sub : T ⊆ S)
+  (sub' : W ⊆ S) (large : ∀ v ∈ W, Rainbow.Book.Star c T a v (r v)) (pa : 0 < a) (ha : A ≤ a * s) (i : C) :
+  (Rainbow.Book.count W fun (v : V) => r v = i) ≤ s
+'Rainbow.Book.star_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.short_lists.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q m : ℕ} {x : V} {a : ℕ} (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S) (hx : x ∈ S)
+  (hT : T.card ≤ m * a) (pa : 0 < a) : (Rainbow.Book.lists P T a x).card ≤ m * q
+'Rainbow.Book.short_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.unlisted.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A q s : ℕ} {x : V} {r : V → C} {a : ℕ} (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S) (sw : W ⊆ S) (hx : x ∈ S)
+  (large : ∀ v ∈ W, Rainbow.Book.Star c T a v (r v)) (pa : 0 < a) (ha : A ≤ a * s)
+  (rare : ∀ v ∈ W, x ≠ v ∧ c x v ≠ r v ∧ c x v ∉ Rainbow.Book.lists P T a x) : W.card * (6 * a) ≤ T.card * (q * s)
+'Rainbow.Book.unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.descend.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {c : V → V → C} {x : V} {m d : ℕ} {y : V} (p : Rainbow.Canopy.Deep c d x (m + 1) y) : Rainbow.Canopy.Deep c d x m y
+'Rainbow.Canopy.descend' depends on axioms: [propext, Quot.sound]
+Rainbow.Canopy.obstruction.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {c : V → V → C} {d : ℕ} (bad : ¬∃ (x : V) (y : V), Rainbow.Canopy.Deep c d x (d + 1) y) :
+  Nonempty (Rainbow.Canopy.Barrier c (d + 1))
+'Rainbow.Canopy.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.local_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S Y : Finset V} {c : V → V → C} {B : Finset C} {b A q m s : ℕ} (H : Rainbow.Caps c S B b A) (sub : Y ⊆ S)
+  (hs : A ≤ s * s) (D : V → Finset C) (short : ∀ y ∈ Y, (D y).card ≤ q) (g : V → V → Prop)
+  (few : ∀ y ∈ Y, Rainbow.Book.count Y (g y) ≤ m) (hit : ∀ y ∈ Y, ∀ u ∈ Y, ¬g y u → ¬g u y → y ≠ u ∧ c y u ∈ D y) :
+  Y.card ≤ 3 * q * s + 2 * m
+'Rainbow.Canopy.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.fibres.{u_1, u_3} {V : Type u_1} [DecidableEq V] {Y : Finset V} {m : ℕ} {I : Type u_3} [Fintype I]
+  (r : V → I) (h : ∀ T ⊆ Y, (∀ y ∈ T, ∀ u ∈ T, r y = r u) → T.card ≤ m) : Y.card ≤ Fintype.card I * m
+'Rainbow.Canopy.fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.banned.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {c : V → V → C} {m : ℕ} (Y : Finset V) (x : V) (L : Finset C)
+  (cap : ∀ u ∈ Y, (Rainbow.Book.count Y fun (v : V) => c x v = c x u) ≤ m) :
+  (Rainbow.Book.count Y fun (u : V) => c x u ∈ L) ≤ L.card * m
+'Rainbow.Canopy.banned' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.light_cap.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S Y : Finset V} {c : V → V → C} {x : V} {m : ℕ} (sub : Y ⊆ S) (light : ∀ y ∈ Y, Rainbow.Canopy.Light c S m x y)
+  (u : V) (hu : u ∈ Y) : (Rainbow.Book.count Y fun (v : V) => c x v = c x u) ≤ m
+'Rainbow.Canopy.light_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.two_views.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S U Y : Finset V} {c : V → V → C} {B : Finset C} {x z : V} {b A q m : ℕ} (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Canopy.Barrier c q) (sub : U ⊆ S) (su : Y ⊆ U) (hs : A ≤ m * m) (pos : 1 ≤ m)
+  (h : ∀ y ∈ Y, Rainbow.Canopy.Light c S m x y ∧ Rainbow.Canopy.Light c U m z y ∧ c x y ≠ c z y) :
+  Y.card ≤ Rainbow.Canopy.factor q * m
+'Rainbow.Canopy.two_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.one_view.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S : Finset V} {c : V → V → C} {B : Finset C} {x : V} {b A q : ℕ} (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Canopy.Barrier c q) (hx : x ∈ S) : (Rainbow.nbr c S B x).card ≤ Rainbow.Canopy.factor q * b
+'Rainbow.Canopy.one_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.heavy.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S U : Finset V} {c : V → V → C} {B : Finset C} {A m : ℕ} (sub : U ⊆ S) (C0 : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * A)
+  (x : V) : Rainbow.Book.count U (Rainbow.Canopy.Mutual c U B m x) * m * m ≤ U.card * (2 * A)
+'Rainbow.Canopy.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.charge.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {U T : Finset V} {c : V → V → C} {B : Finset C} {m : ℕ} (_sc : ∀ (u v : V), c u v = c v u) (R : V → V → Prop)
+  (hit : ∀ x ∈ U, ∀ y ∈ U, x ≠ y → c x y ∈ B → R x y ∨ R y x ∨ Rainbow.Canopy.Mutual c T B m x y) (r h : ℕ)
+  (few : ∀ x ∈ U, Rainbow.Book.count U (R x) ≤ r)
+  (both' : ∀ x ∈ U, Rainbow.Book.count U (Rainbow.Canopy.Mutual c T B m x) ≤ h) :
+  Rainbow.mass c U B ≤ U.card * (2 * r + h)
+'Rainbow.Canopy.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.mass_limit.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S : Finset V} {c : V → V → C} {B : Finset C} {q t : ℕ} (H : Rainbow.Caps c S B (t ^ 4) (t ^ 6))
+  (P : Rainbow.Canopy.Barrier c q) (size : S.card = t ^ 5) (pt : 1 ≤ t) :
+  Rainbow.mass c S B ≤ Rainbow.Canopy.cost q * t ^ 8
+'Rainbow.Canopy.mass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.down.{u_1, u_2} {V : Type u_1} {C : Type u_2} {c : V → V → C} {x z y : V} {d j : ℕ}
+  (h : Rainbow.Defect.Reach c d x z (j + 1) y) : Rainbow.Defect.Reach c d x z j y
+'Rainbow.Defect.down' depends on axioms: [propext, Quot.sound]
+Rainbow.Defect.double_view.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S Y : Finset V} {c : V → V → C} {B : Finset C} {x z v w : V} {b A m d : ℕ} (H : Rainbow.Caps c S B b A) (sub : Y ⊆ S)
+  (hs : A ≤ m * m) (pos : 1 ≤ m) (views : Rainbow.Defect.Views c S Y m x z v w)
+  (big : Rainbow.Defect.loss d * m < Y.card) : Rainbow.Defect.Supply c d x z ∨ Rainbow.Defect.Supply c d v w
+'Rainbow.Defect.double_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.many_diverse.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S : Finset V} {c : V → V → C} {B : Finset C} {b A m h : ℕ} (H : Rainbow.Caps c S B b A) (pm : 1 ≤ m)
+  (mh : S.card * (2 * A) ≤ h * m * m) (hb : h ≤ b) (large : 15 * S.card * h + 48 * b * b < Rainbow.mass c S B) :
+  h ≤ Rainbow.Book.count S (Rainbow.Defect.Diverse c S m h B)
+'Rainbow.Defect.many_diverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.select_views.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S : Finset V} {c : V → V → C} {B : Finset C} {m h f : ℕ} (pos : 1 ≤ h) (size : S.card ≤ f * h)
+  (many : h ≤ Rainbow.Book.count S (Rainbow.Defect.Diverse c S m h B)) :
+  ∃ (x : V) (z : V) (v : V) (w : V), x ≠ z ∧ v ≠ w ∧ ∃ U ⊆ S, h ≤ U.card * f ^ 4 ∧ Rainbow.Defect.Views c S U m x z v w
+'Rainbow.Defect.select_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.pair_supply.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] [Fintype C]
+  {S : Finset V} {c : V → V → C} {B : Finset C} {b A m h f d : ℕ} (H : Rainbow.Caps c S B b A) (pm : 1 ≤ m)
+  (hs : A ≤ m * m) (mh : S.card * (2 * A) ≤ h * m * m) (hb : h ≤ b)
+  (large : 15 * S.card * h + 48 * b * b < Rainbow.mass c S B) (size : S.card ≤ f * h)
+  (space : Rainbow.Defect.loss d * m * f ^ 4 < h) : ∃ (x : V) (z : V), x ≠ z ∧ Rainbow.Defect.Supply c d x z
+'Rainbow.Defect.pair_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.ring_next.{u_1} {W : Type u_1} [DecidableEq W] {l : ℕ} {a : ℕ → W} (cl : a l = a 0) {i : ℕ} (hi : i < l) :
+  a (i + 1) ∈ Finset.image a (Finset.range l)
+'Rainbow.ring_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Rings.info.{u_1} {W : Type u_1} [DecidableEq W] {R : Finset W} {D : Finset (W × W)} (r : Rainbow.Rings R D) :
+  D.card ≤ R.card ∧ ∀ e ∈ D, e.1 ∈ R ∧ e.2 ∈ R
+'Rainbow.Rings.info' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.ForestOver.info.{u_1} {W : Type u_1} [DecidableEq W] {X R : Finset W} {E D : Finset (W × W)}
+  (t : Rainbow.ForestOver R D X E) (r : Rainbow.Rings R D) : E.card ≤ X.card ∧ ∀ e ∈ E, e.1 ∈ X ∧ e.2 ∈ X
+'Rainbow.ForestOver.info' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.ForestOver.mono.{u_1} {W : Type u_1} [DecidableEq W] {X R : Finset W} {E D : Finset (W × W)}
+  (t : Rainbow.ForestOver R D X E) : R ⊆ X ∧ D ⊆ E
+'Rainbow.ForestOver.mono' depends on axioms: [propext, Quot.sound]
+Rainbow.one_ring.{u_1} {W : Type u_1} [DecidableEq W] {l : ℕ} (hl : 3 ≤ l) (a : ℕ → W) (cl : a l = a 0)
+  (inj : Set.InjOn a ↑(Finset.range l)) :
+  Rainbow.Pseudoforest (Finset.image a (Finset.range l)) (Rainbow.ringEdges l a) ∧
+    Rainbow.Cyclic (Finset.image a (Finset.range l)) (Rainbow.ringEdges l a)
+'Rainbow.one_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.cyclic_copy_ring.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {X : Finset W}
+  {E : Finset (W × W)} {c : V → V → C} {S : Finset V} (cy : Rainbow.Cyclic X E) (emb : Rainbow.Copy c X E)
+  (allV : ∀ (v : V), v ∈ S) : ∃ (l : ℕ), 3 ≤ l ∧ Rainbow.RingIn c S ∅ l
+'Rainbow.cyclic_copy_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.RingSupply.spare.{u_2, u_3} {V : Type u_2} {C : Type u_3} {c : V → V → C} {S : Finset V} {h : ℕ} [DecidableEq V]
+  (supply : Rainbow.RingSupply c S h) (hpos : 3 ≤ h) (U : Finset V) (hu : U.card ≤ h) : ∃ v ∈ S, v ∉ U
+'Rainbow.RingSupply.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.tint_eq.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {X : Finset W} {E : Finset (W × W)}
+  {c : V → V → C} {f g : W → V} (inside : ∀ e ∈ E, e.1 ∈ X ∧ e.2 ∈ X) (agree : ∀ x ∈ X, g x = f x) (e : W × W) :
+  e ∈ E → Rainbow.tint c g e = Rainbow.tint c f e
+'Rainbow.tint_eq' depends on axioms: [propext, Quot.sound]
+Rainbow.place_rings.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {R : Finset W} {D : Finset (W × W)}
+  {c : V → V → C} {S : Finset V} {h : ℕ} [DecidableEq V] [DecidableEq C] [DecidableEq W] (r : Rainbow.Rings R D)
+  (supply : Rainbow.RingSupply c S h) (hpos : 3 ≤ h) (size : R.card ≤ h) : Rainbow.Placed c S R D
+'Rainbow.place_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.layer_nested.{u_2, u_3} {V : Type u_2} {C : Type u_3} [DecidableEq V] [DecidableEq C] (c : V → V → C) (h : ℕ)
+  (S : Finset V) : Antitone (Rainbow.layer c h S)
+'Rainbow.layer_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.layer_sub.{u_2, u_3} {V : Type u_2} {C : Type u_3} [DecidableEq V] [DecidableEq C] (c : V → V → C) (h : ℕ)
+  (S : Finset V) (j : ℕ) : Rainbow.layer c h S j ⊆ S
+'Rainbow.layer_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.layer_next.{u_2, u_3} {V : Type u_2} {C : Type u_3} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {c : V → V → C} {h : ℕ} {x : V} {j : ℕ} (hx : x ∈ Rainbow.layer c h S (j + 1)) (U : Finset V) (F : Finset C)
+  (hu : U.card ≤ h) (hf : F.card ≤ h) : ∃ y ∈ Rainbow.layer c h S j, y ∉ U ∧ c x y ∉ F
+'Rainbow.layer_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.place_forest.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} [DecidableEq W] [DecidableEq V]
+  [DecidableEq C] {X R : Finset W} {E D : Finset (W × W)} {S : Finset V} {c : V → V → C} {h : ℕ} (r : Rainbow.Rings R D)
+  (t : Rainbow.ForestOver R D X E) (supply : Rainbow.RingSupply c (Rainbow.layer c h S h) h) (hpos : 3 ≤ h) (j : ℕ)
+  (size : j + X.card ≤ h) : Rainbow.Placed c (Rainbow.layer c h S j) X E
+'Rainbow.place_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.layer_mass.{u_2, u_3} {V : Type u_2} {C : Type u_3} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {c : V → V → C} {h b : ℕ} {B : Finset C}
+  (peel : ∀ T ⊆ S, Rainbow.mass c T B ≤ Rainbow.mass c (Rainbow.core c T ∅ (2 * h)) B + 40 * h ^ 2 * b ^ 2) (j : ℕ) :
+  Rainbow.mass c S B ≤ Rainbow.mass c (Rainbow.layer c h S j) B + j * (40 * h ^ 2 * b ^ 2)
+'Rainbow.layer_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.layer_supply.{u_2, u_3} {V : Type u_2} {C : Type u_3} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {c : V → V → C} {h b A : ℕ} {B : Finset C}
+  (hm : Rainbow.bound h b A S.card + 40 * ↑h ^ 3 * ↑b ^ 2 + 2 * ↑h * ↑S.card + 2 * ↑h * ↑b < ↑(Rainbow.mass c S B))
+  (peel : ∀ T ⊆ S, Rainbow.mass c T B ≤ Rainbow.mass c (Rainbow.core c T ∅ (2 * h)) B + 40 * h ^ 2 * b ^ 2)
+  (loss :
+    ∀ T ⊆ S,
+      ∀ (U : Finset V) (F : Finset C),
+        Rainbow.mass c T B ≤ Rainbow.mass c (T \ U) (B \ F) + 2 * U.card * S.card + 2 * F.card * b)
+  (rings :
+    ∀ T ⊆ S,
+      ∀ (F : Finset C),
+        F.card ≤ h →
+          ∀ (l : ℕ),
+            3 ≤ l → l ≤ h → Rainbow.bound h b A S.card < ↑(Rainbow.mass c T (B \ F)) → Rainbow.RingIn c T F l) :
+  Rainbow.RingSupply c (Rainbow.layer c h S h) h
+'Rainbow.layer_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.embed_pseudoforest.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} [DecidableEq W] [DecidableEq V]
+  [DecidableEq C] {X : Finset W} {E : Finset (W × W)} {S : Finset V} {c : V → V → C} {h b A : ℕ} {B : Finset C}
+  (p : Rainbow.Pseudoforest X E) (hpos : 3 ≤ h) (hX : X.card ≤ h)
+  (hm : Rainbow.bound h b A S.card + 40 * ↑h ^ 3 * ↑b ^ 2 + 2 * ↑h * ↑S.card + 2 * ↑h * ↑b < ↑(Rainbow.mass c S B))
+  (peel : ∀ T ⊆ S, Rainbow.mass c T B ≤ Rainbow.mass c (Rainbow.core c T ∅ (2 * h)) B + 40 * h ^ 2 * b ^ 2)
+  (loss :
+    ∀ T ⊆ S,
+      ∀ (U : Finset V) (F : Finset C),
+        Rainbow.mass c T B ≤ Rainbow.mass c (T \ U) (B \ F) + 2 * U.card * S.card + 2 * F.card * b)
+  (rings :
+    ∀ T ⊆ S,
+      ∀ (F : Finset C),
+        F.card ≤ h →
+          ∀ (l : ℕ),
+            3 ≤ l → l ≤ h → Rainbow.bound h b A S.card < ↑(Rainbow.mass c T (B \ F)) → Rainbow.RingIn c T F l) :
+  Rainbow.Copy c X E
+'Rainbow.embed_pseudoforest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mem_vert.{u_1} {V : Type u_1} [DecidableEq V] (f : ℕ → V) {i m : ℕ} (h : i ≤ m) : f i ∈ Rainbow.verts f m
+'Rainbow.mem_vert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.mem_link.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (f : ℕ → V)
+  {i m : ℕ} (h : i < m) : c (f i) (f (i + 1)) ∈ Rainbow.links c f m
+'Rainbow.mem_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.verts_le.{u_1} {V : Type u_1} [DecidableEq V] (f : ℕ → V) (m : ℕ) : (Rainbow.verts f m).card ≤ m + 1
+'Rainbow.verts_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.links_le.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (f : ℕ → V)
+  (m : ℕ) : (Rainbow.links c f m).card ≤ m
+'Rainbow.links_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Trail.start.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V} {x : V}
+  (c : V → V → C) (F : Finset C) (hx : x ∈ S) : Rainbow.Trail c S F (fun (x_1 : ℕ) => x) 0
+'Rainbow.Trail.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.snoc_old.{u_1} {V : Type u_1} [DecidableEq V] (f : ℕ → V) (x : V) {i m : ℕ} (hi : i ≤ m) :
+  Rainbow.snoc f m x i = f i
+'Rainbow.snoc_old' does not depend on any axioms
+Rainbow.snoc_last.{u_1} {V : Type u_1} [DecidableEq V] (f : ℕ → V) (m : ℕ) (x : V) : Rainbow.snoc f m x (m + 1) = x
+'Rainbow.snoc_last' depends on axioms: [propext, Quot.sound]
+Rainbow.add_inj.{u_3} {W : Type u_3} {a g : ℕ → W} {n : ℕ} (i : Set.InjOn a ↑(Finset.range n)) (e : ∀ j < n, g j = a j)
+  (d : ∀ j < n, a j ≠ g n) : Set.InjOn g ↑(Finset.range (n + 1))
+'Rainbow.add_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Trail.diff_snoc.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {f : ℕ → V} {m : ℕ} {x : V} (P : Rainbow.Trail c S F f m)
+  (d : c (f m) x ∉ Rainbow.links c f m) :
+  Set.InjOn (fun (i : ℕ) => c (Rainbow.snoc f m x i) (Rainbow.snoc f m x (i + 1))) ↑(Finset.range (m + 1))
+'Rainbow.Trail.diff_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Trail.step.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {f : ℕ → V} {m : ℕ} {x : V} (P : Rainbow.Trail c S F f m) (hx : x ∈ S)
+  (hv : x ∉ Rainbow.verts f m) (hc : c (f m) x ∉ F) (d : c (f m) x ∉ Rainbow.links c f m) :
+  Rainbow.Trail c S F (Rainbow.snoc f m x) (m + 1)
+'Rainbow.Trail.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Trail.close.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {f : ℕ → V} {m : ℕ} (P : Rainbow.Trail c S F f m) (hc : c (f m) (f 0) ∉ F)
+  (d : c (f m) (f 0) ∉ Rainbow.links c f m) : Rainbow.RingIn c S F (m + 1)
+'Rainbow.Trail.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.verts_snoc.{u_1} {V : Type u_1} [DecidableEq V] (f : ℕ → V) (m : ℕ) (x : V) :
+  Rainbow.verts (Rainbow.snoc f m x) (m + 1) = insert x (Rainbow.verts f m)
+'Rainbow.verts_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.links_snoc.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (f : ℕ → V)
+  (m : ℕ) (x : V) : Rainbow.links c (Rainbow.snoc f m x) (m + 1) = insert (c (f m) x) (Rainbow.links c f m)
+'Rainbow.links_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Trail.clean.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {f : ℕ → V} {m : ℕ} (P : Rainbow.Trail c S F f m) : Disjoint (Rainbow.links c f m) F
+'Rainbow.Trail.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.RingIn.mono.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S T : Finset V}
+  {F : Finset C} {c : V → V → C} {l : ℕ} (P : Rainbow.RingIn c T F l) (ht : T ⊆ S) : Rainbow.RingIn c S F l
+'Rainbow.RingIn.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.degree_two.{u_1} {W : Type u_1} {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  (small : Rainbow.Graph.Sparse G X) (deg : ∀ x ∈ X, 2 ≤ (Finset.filter (G x) X).card) (x : W) :
+  x ∈ X → (Finset.filter (G x) X).card = 2
+'Rainbow.Graph.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.find_cycle.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  (loop : ∀ (x : W), ¬G x x) (ne : X.Nonempty) (many : ∀ x ∈ X, 2 ≤ (Finset.filter (G x) X).card) :
+  Rainbow.Graph.HasCycle G X
+'Rainbow.Graph.find_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.Circuit.sub.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {l : ℕ} {a : ℕ → W}
+  (p : Rainbow.Graph.Circuit G X a l) : Finset.image a (Finset.range l) ⊆ X
+'Rainbow.Graph.Circuit.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.Circuit.arc.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {l : ℕ} {a : ℕ → W}
+  (p : Rainbow.Graph.Circuit G X a l) {x y : W} (arc : (x, y) ∈ Rainbow.ringEdges l a) :
+  x ∈ Finset.image a (Finset.range l) ∧ y ∈ Finset.image a (Finset.range l) ∧ G x y
+'Rainbow.Graph.Circuit.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.Circuit.two.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {l : ℕ} {a : ℕ → W}
+  (p : Rainbow.Graph.Circuit G X a l) {x : W} (hx : x ∈ Finset.image a (Finset.range l)) :
+  ∃ (u : W) (v : W), u ≠ v ∧ (u, x) ∈ Rainbow.ringEdges l a ∧ (x, v) ∈ Rainbow.ringEdges l a
+'Rainbow.Graph.Circuit.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.Circuit.neighbors.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  {l : ℕ} {a : ℕ → W} (p : Rainbow.Graph.Circuit G X a l) (sym : ∀ (x y : W), G x y → G y x) {x : W}
+  (hx : x ∈ Finset.image a (Finset.range l)) :
+  ∃ (u : W) (v : W),
+    u ≠ v ∧ (u, x) ∈ Rainbow.ringEdges l a ∧ (x, v) ∈ Rainbow.ringEdges l a ∧ {u, v} ⊆ Finset.filter (G x) X
+'Rainbow.Graph.Circuit.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.Circuit.exhaust.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  {l : ℕ} {a : ℕ → W} (p : Rainbow.Graph.Circuit G X a l) (sym : ∀ (x y : W), G x y → G y x)
+  (deg : ∀ x ∈ X, (Finset.filter (G x) X).card = 2) {x y : W} (hx : x ∈ Finset.image a (Finset.range l)) (hy : y ∈ X)
+  (adj : G x y) :
+  y ∈ Finset.image a (Finset.range l) ∧ ((x, y) ∈ Rainbow.ringEdges l a ∨ (y, x) ∈ Rainbow.ringEdges l a)
+'Rainbow.Graph.Circuit.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.Circuit.avoid.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  {l : ℕ} {a : ℕ → W} (p : Rainbow.Graph.Circuit G X a l) (sym : ∀ (x y : W), G x y → G y x) {x : W}
+  (deg : (Finset.filter (G x) X).card ≤ 1) : Rainbow.Graph.Circuit G (X.erase x) a l
+'Rainbow.Graph.Circuit.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.orient_regular.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (deg : ∀ x ∈ X, (Finset.filter (G x) X).card = 2) :
+  ∃ (E : Finset (W × W)), Rainbow.Rings X E ∧ Rainbow.Graph.Covers G X E ∧ (X.Nonempty → Rainbow.Cyclic X E)
+'Rainbow.Graph.orient_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.orient.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} [DecidableRel G] {X : Finset W}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (small : Rainbow.Graph.Sparse G X) :
+  ∃ (E : Finset (W × W)),
+    Rainbow.Pseudoforest X E ∧ Rainbow.Graph.Covers G X E ∧ (Rainbow.Graph.HasCycle G X → Rainbow.Cyclic X E)
+'Rainbow.Graph.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.oriented.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {E : Finset (W × W)}
+  (p : Rainbow.Pseudoforest X E) : Rainbow.Graph.Oriented E
+'Rainbow.Graph.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Sparse.used.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {s t m : ℕ} {f : ℕ → V} (D : Rainbow.Sparse c S F s t) (P : Rainbow.Trail c S F f m)
+  {x : V} (hx : x ∈ S) : (Rainbow.nbr c S (F ∪ Rainbow.links c f m) x).card ≤ t + m * s
+'Rainbow.Sparse.used' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Sparse.room.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {s t m : ℕ} {f : ℕ → V} (D : Rainbow.Sparse c S F s t) (P : Rainbow.Trail c S F f m) :
+  S.card ≤ (Rainbow.choices c S F f m).card + (m + 1 + (t + m * s))
+'Rainbow.Sparse.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.fresh.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V} {F : Finset C}
+  {c : V → V → C} {m : ℕ} {f : ℕ → V} {i : ℕ} (hi : i ≤ m) {y : V} (hy : y ∈ S) (hv : y ∉ Rainbow.verts f m)
+  (hu : y ∉ Rainbow.nbr c S (F ∪ Rainbow.links c f m) (f i)) : c (f i) y ∉ F ∧ c (f i) y ∉ Rainbow.links c f m
+'Rainbow.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.next_trail.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {m : ℕ} {f : ℕ → V} (P : Rainbow.Trail c S F f m) {x : V}
+  (hx : x ∈ Rainbow.choices c S F f m) : Rainbow.Trail c S F (Rainbow.snoc f m x) (m + 1)
+'Rainbow.next_trail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Sparse.path.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {s t m : ℕ} (D : Rainbow.Sparse c S F s t) (hm : m + 1 + (t + m * s) < S.card) :
+  ∃ (f : ℕ → V), Rainbow.Trail c S F f m
+'Rainbow.Sparse.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.collision.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V} {F : Finset C}
+  {c : V → V → C} {s t m : ℕ} {f : ℕ → V} (D : Rainbow.Sparse c S F s t) (P : Rainbow.Trail c S F f m)
+  (bad : ¬Rainbow.RingIn c S F (m + 2)) :
+  S.card ≤ {y ∈ S | f m ≠ y ∧ c (f 0) y ∉ F ∧ c (f m) y = c (f 0) y}.card + (m + 1 + 2 * (t + m * s))
+'Rainbow.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Sparse.cycle.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {c : V → V → C} {s t m : ℕ} (D : Rainbow.Sparse c S F s t)
+  (size : (2 * m + 4) * s + 2 * t + 2 * m + 2 < S.card) : Rainbow.RingIn c S F (m + 3)
+'Rainbow.Sparse.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.big_star.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S T : Finset V}
+  {F : Finset C} {c : V → V → C} {s t l : ℕ} (sym : ∀ (x y : V), c x y = c y x) (bad : ¬Rainbow.RingIn c S F l)
+  (hl : 3 ≤ l) (hT : T ⊆ S) (ht : ∀ x ∈ T, (Rainbow.nbr c T F x).card ≤ t)
+  (size : (2 * (l - 3) + 4) * s + 2 * t + 2 * (l - 3) + 2 < T.card) : ∃ v ∈ S, ∃ r ∉ F, s < (Rainbow.nbr c S {r} v).card
+'Rainbow.big_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.low.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {S T : Finset V}
+  {B : Finset C} {b A : ℕ} (H : Rainbow.Caps c S B b A) {q : ℕ} (hT : T ⊆ S)
+  (h : ∀ x ∈ T, (Rainbow.palette c T x).card ≤ q) : 2 * T.card ≤ 2 + 3 * q * b
+'Rainbow.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.core_loss.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B F : Finset C} {b A h : ℕ} (H : Rainbow.Caps c S B b A) (hh : 3 ≤ h) (hF : F.card ≤ h) :
+  S.card ≤ (Rainbow.core c S F (2 * h)).card + 5 * h * b
+'Rainbow.core_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.peel.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {S : Finset V}
+  {B : Finset C} {b A h : ℕ} (H : Rainbow.Caps c S B b A) (hh : 3 ≤ h) (T : Finset V) (ht : T ⊆ S) :
+  Rainbow.mass c T B ≤ Rainbow.mass c (Rainbow.core c T ∅ (2 * h)) B + 40 * h ^ 2 * b ^ 2
+'Rainbow.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.deep_sub.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (R : Finset V)
+  (F : Finset C) (h j : ℕ) : Rainbow.deep c R F h j ⊆ R
+'Rainbow.deep_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.deep_loss.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B F : Finset C} {b A h : ℕ} {c : V → V → C} (H : Rainbow.Caps c S B b A) (hh : 3 ≤ h) (hF : F.card ≤ h) (j : ℕ) :
+  S.card ≤ (Rainbow.deep c S F h j).card + j * (5 * h * b)
+'Rainbow.deep_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.step_out.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {T : Finset V} {F : Finset C}
+  {h : ℕ} {c : V → V → C} {f : ℕ → V} {m : ℕ} (x : f m ∈ Rainbow.core c T F (2 * h)) (size : m + 1 ≤ h) (r : C) :
+  ∃ z ∈ T, z ∉ Rainbow.verts f m ∧ c (f m) z ∉ F ∧ c (f m) z ∉ Rainbow.links c f m ∧ c (f m) z ≠ r
+'Rainbow.step_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.return_path.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {h : ℕ} {c : V → V → C} {r : C} {f : ℕ → V} {m j : ℕ} (sym : ∀ (x y : V), c x y = c y x)
+  (p : Rainbow.Trail c S F f m) (endpt : f m ∈ Rainbow.deep c (Rainbow.nbr c S {r} (f 0)) F h j) (size : m + j + 1 ≤ h)
+  (hr : r ∉ F) (free : r ∉ Rainbow.links c f m) : Rainbow.RingIn c S F (m + j + 1)
+'Rainbow.return_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.seed.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V} {F : Finset C}
+  {c : V → V → C} {u v y : V} (hv : v ∈ S) (hu : u ∈ S) (hvu : v ≠ u) (hd : c v u ∉ F) (hy : y ∈ S) (hvy : v ≠ y)
+  (huy : u ≠ y) (he : c u y ∉ F) (hne : c u y ≠ c v u) :
+  ∃ (f : ℕ → V),
+    Rainbow.Trail c S F f 2 ∧ f 0 = v ∧ f 2 = y ∧ Rainbow.links c f 2 = {c u y, c v u} ∧ Rainbow.verts f 2 = {y, u, v}
+'Rainbow.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.return_forced.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {F : Finset C} {h : ℕ} {c : V → V → C} {u v y : V} {r : C} {l : ℕ} (sym : ∀ (x y : V), c x y = c y x)
+  (bad : ¬Rainbow.RingIn c S F l) (hl : 3 ≤ l) (lh : l ≤ h) (hv : v ∈ S) (hu : u ∈ S) (hvu : v ≠ u) (hr : r ∉ F)
+  (hd : c v u ∉ F) (hne : c v u ≠ r) (hy : y ∈ Rainbow.deep c (Rainbow.nbr c S {r} v) F h (l - 3)) :
+  c u y ∈ insert r F ∨ c u y = c v u
+'Rainbow.return_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_low.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {c : V → V → C} {u v y : V} {r : C} (sym : ∀ (x y : V), c x y = c y x) (bad : ¬Rainbow.RingIn c S ∅ 4) (hv : v ∈ S)
+  (hu : u ∈ S) (hvu : v ≠ u) (hne : c v u ≠ r) (hy : y ∈ Rainbow.oddSet c S v u r) :
+  (Rainbow.palette c (Rainbow.oddSet c S v u r) y).card ≤ 3
+'Rainbow.square_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.harmonic.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  (hs : ∀ (x y : V), c x y = c y x) (S : Finset V) (B : Finset C) (d L : ℕ)
+  (step : ∀ T ⊆ S, d < T.card → ∃ x ∈ T, T.card * (Rainbow.nbr c T B x).card ≤ L) :
+  ↑(Rainbow.mass c S B) ≤ ↑d ^ 2 + 2 * ↑L * (1 + Real.log ↑S.card)
+'Rainbow.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.charge.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V} {B : Finset C}
+  {b A : ℕ} {c : V → V → C} {r : C} {v : V} (H : Rainbow.Caps c S B b A) (hv : v ∈ S)
+  (big : b < (Rainbow.nbr c S {r} v).card) {G : Finset C} {K : ℕ}
+  (many : ∀ u ∈ Rainbow.nbr c S B v, S.card ≤ K * (Rainbow.nbr c (Rainbow.nbr c S {r} v) G u).card) :
+  S.card * (Rainbow.nbr c S B v).card ≤ K * (G.card * A)
+'Rainbow.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_delete.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B : Finset C} {b A : ℕ} {c : V → V → C} (H : Rainbow.Caps c S B b A) (bad : ¬Rainbow.RingIn c S ∅ 4)
+  (size : 100 * b < S.card) : ∃ v ∈ S, S.card * (Rainbow.nbr c S B v).card ≤ 12 * A
+'Rainbow.square_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.forbidden_clean.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B F : Finset C} {b A h : ℕ} {c : V → V → C} (H : Rainbow.Caps c S B b A) (hf : F.card ≤ h) :
+  ∃ T ⊆ S, S.card ≤ T.card + 2 * h * b ∧ ∀ x ∈ T, (Rainbow.nbr c T F x).card ≤ b
+'Rainbow.forbidden_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.find_red.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B F : Finset C} {b A h : ℕ} {c : V → V → C} {l : ℕ} (H : Rainbow.Caps c S B b A) (bad : ¬Rainbow.RingIn c S F l)
+  (hl : 3 ≤ l) (lh : l ≤ h) (hf : F.card ≤ h) (size : Rainbow.cutOff h * b < S.card) :
+  ∃ v ∈ S, ∃ r ∉ F, S.card < 2 * h ^ 2 * (Rainbow.nbr c S {r} v).card
+'Rainbow.find_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.cycle_delete.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B F : Finset C} {b A h : ℕ} {c : V → V → C} {l : ℕ} (H : Rainbow.Caps c S B b A) (bad : ¬Rainbow.RingIn c S F l)
+  (hl : 3 ≤ l) (lh : l ≤ h) (hf : F.card ≤ h) (df : Disjoint B F) (size : Rainbow.cutOff h * b < S.card) :
+  ∃ v ∈ S, S.card * (Rainbow.nbr c S B v).card ≤ 8 * h ^ 3 * A
+'Rainbow.cycle_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B : Finset C} {b A : ℕ} {c : V → V → C} (H : Rainbow.Caps c S B b A) (bad : ¬Rainbow.RingIn c S ∅ 4) :
+  ↑(Rainbow.mass c S B) ≤ 10000 * ↑b ^ 2 + 24 * ↑A * (1 + Real.log ↑S.card)
+'Rainbow.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V} {B : Finset C}
+  {b A : ℕ} {c : V → V → C} (H : Rainbow.Caps c S B b A)
+  (hm : 10000 * ↑b ^ 2 + 24 * ↑A * (1 + Real.log ↑S.card) < ↑(Rainbow.mass c S B)) : Rainbow.RingIn c S ∅ 4
+'Rainbow.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.cycle_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B F : Finset C} {b A h : ℕ} {c : V → V → C} {l : ℕ} (H : Rainbow.Caps c S B b A) (bad : ¬Rainbow.RingIn c S F l)
+  (hl : 3 ≤ l) (lh : l ≤ h) (hf : F.card ≤ h) (df : Disjoint B F) : ↑(Rainbow.mass c S B) ≤ Rainbow.bound h b A S.card
+'Rainbow.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.bound_mono {b A h n m : ℕ} (e : n ≤ m) : Rainbow.bound h b A n ≤ Rainbow.bound h b A m
+'Rainbow.bound_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.protected_ring.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B : Finset C} {b A h : ℕ} {c : V → V → C} (H : Rainbow.Caps c S B b A) (T : Finset V) (ht : T ⊆ S) (F : Finset C)
+  (hf : F.card ≤ h) (l : ℕ) (hl : 3 ≤ l) (lh : l ≤ h) (hm : Rainbow.bound h b A S.card < ↑(Rainbow.mass c T (B \ F))) :
+  Rainbow.RingIn c T F l
+'Rainbow.protected_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.force.{u_1, u_2, u_3} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {S : Finset V}
+  {B : Finset C} {b A h : ℕ} {c : V → V → C} {W : Type u_3} [DecidableEq W] {X : Finset W} {E : Finset (W × W)}
+  (H : Rainbow.Caps c S B b A) (p : Rainbow.Pseudoforest X E) (hh : 3 ≤ h) (hx : X.card ≤ h)
+  (hm : Rainbow.bound h b A S.card + 40 * ↑h ^ 3 * ↑b ^ 2 + 2 * ↑h * ↑S.card + 2 * ↑h * ↑b < ↑(Rainbow.mass c S B)) :
+  Rainbow.Copy c X E
+'Rainbow.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.refund {k : ℕ} {e : Rainbow.Cuts.Money k} {i : Fin k} {d : ℕ} (h : d ≤ e i) (j : Fin k) :
+  (Rainbow.Cuts.spend e i d j + if j = i then d else 0) = e j
+'Rainbow.Cuts.refund' depends on axioms: [propext]
+Rainbow.Cuts.spent {k : ℕ} {e : Rainbow.Cuts.Money k} {i : Fin k} {d : ℕ} (h : d ≤ e i) :
+  ∑ j : Fin k, Rainbow.Cuts.spend e i d j + d = ∑ j : Fin k, e j
+'Rainbow.Cuts.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.afford {k : ℕ} {e : Rainbow.Cuts.Money k} {d : ℕ} (h : k * d < ∑ i : Fin k, e i) :
+  ∃ (i : Fin k), d + 1 ≤ e i
+'Rainbow.Cuts.afford' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.splitCut {k : ℕ} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k} {i : Fin k} {a b : ℕ}
+  (h : a * b ≤ e i) (p : Rainbow.Cuts.add a (Rainbow.Cuts.add b P) (Rainbow.Cuts.spend e i (a * b))) :
+  Rainbow.Cuts.add (a + b) P e
+'Rainbow.Cuts.splitCut' depends on axioms: [propext, Quot.sound]
+Rainbow.Cuts.star {k : ℕ} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k} {i : Fin k} {a : ℕ} (h : a ≤ e i)
+  (p : Rainbow.Cuts.add a P (Rainbow.Cuts.spend e i a)) : Rainbow.Cuts.add (a + 1) P e
+'Rainbow.Cuts.star' depends on axioms: [propext, Quot.sound]
+Rainbow.Cuts.pull {k a b : ℕ} {P : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k}
+  (p : Rainbow.Cuts.add a (Rainbow.Cuts.add b P) e) : Rainbow.Cuts.add b (Rainbow.Cuts.add a P) e
+'Rainbow.Cuts.pull' depends on axioms: [propext, Quot.sound]
+Rainbow.Cuts.pullMany {k m a b : ℕ} {P : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k}
+  (p : Rainbow.Cuts.many m a (Rainbow.Cuts.add b P) e) : Rainbow.Cuts.add b (Rainbow.Cuts.many m a P) e
+'Rainbow.Cuts.pullMany' depends on axioms: [propext, Quot.sound]
+Rainbow.Cuts.base {k : ℕ} {P : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k} {a : ℕ} (ha : a ≤ 1) (p : P e) :
+  Rainbow.Cuts.add a P e
+'Rainbow.Cuts.base' depends on axioms: [propext]
+Rainbow.Cuts.emptyReady {k : ℕ} : Rainbow.Cuts.ready Rainbow.Cuts.emptyPool 0
+'Rainbow.Cuts.emptyReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.manyZero {k : ℕ} (m : ℕ) : Rainbow.Cuts.ready (Rainbow.Cuts.many m 0 Rainbow.Cuts.emptyPool) 0
+'Rainbow.Cuts.manyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.manyOne {k : ℕ} (m : ℕ) : Rainbow.Cuts.ready (Rainbow.Cuts.many m 1 Rainbow.Cuts.emptyPool) 0
+'Rainbow.Cuts.manyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.stepEdges (n : ℕ) : Rainbow.Cuts.edges (n + 1) = Rainbow.Cuts.edges n + n
+'Rainbow.Cuts.stepEdges' depends on axioms: [propext]
+Rainbow.Cuts.twice (n : ℕ) : 2 * Rainbow.Cuts.edges n + n = n * n
+'Rainbow.Cuts.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.cross (a b : ℕ) : Rainbow.Cuts.edges (a + b) = Rainbow.Cuts.edges a + Rainbow.Cuts.edges b + a * b
+'Rainbow.Cuts.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.least (n : ℕ) : n ≤ Rainbow.Cuts.edges n + 1
+'Rainbow.Cuts.least' depends on axioms: [propext, Quot.sound]
+Rainbow.Cuts.clusters (k n : ℕ) :
+  Rainbow.Cuts.ready (Rainbow.Cuts.many k n Rainbow.Cuts.emptyPool) (k * Rainbow.Cuts.edges n)
+'Rainbow.Cuts.clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.stars {k : ℕ} {P : Rainbow.Cuts.Pool k} {C n : ℕ} (hp : Rainbow.Cuts.ready P C)
+  (hc : k * k ≤ C ∨ k * n ≤ C) : Rainbow.Cuts.ready (Rainbow.Cuts.add n P) (Rainbow.Cuts.edges n + C)
+'Rainbow.Cuts.stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.splitSize {k r x e : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hx : 16 * k ≤ x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (he : Rainbow.Cuts.big k r ≤ e) :
+  ∃ (t : ℕ) (y : ℕ),
+    x = y + t ∧
+      0 < y ∧
+        2 ≤ t ∧
+          t ≤ y ∧
+            t ≤ Rainbow.Cuts.edges r ∧
+              y * t ≤ e ∧
+                Rainbow.Cuts.big k r ≤ 4 * t * y ∧ (e - y * t < Rainbow.Cuts.top k r ∨ Rainbow.Cuts.big k r ≤ e - y * t)
+'Rainbow.Cuts.splitSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.save {E t y : ℕ} (hy : 0 < y) (ht : 2 ≤ t) (h : E ≤ 4 * t * y) :
+  ↑E * (Real.log ↑(y + t) - Real.log ↑y) ≤ 16 * ↑(Rainbow.Cuts.edges t)
+'Rainbow.Cuts.save' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.progress {k r x X C : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hlog : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r)
+  (hX : 4 * k * r ≤ X) (hx : 0 < x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (hs : x < 16 * k ∨ Rainbow.Cuts.edges x ≤ k * Rainbow.Cuts.top k r)
+  (hpot : ↑(Rainbow.Cuts.big k r) * (Real.log ↑X - Real.log ↑x) ≤ 16 * ↑C) : k * k ≤ C
+'Rainbow.Cuts.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.grow {k r X x C : ℕ} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k} (hr : 64 ≤ r) (hk : r * r ≤ k)
+  (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) (hX : 4 * k * r ≤ X) (hx : 0 < x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (hC : k * Rainbow.Cuts.edges r ≤ C) (hp : Rainbow.Cuts.ready P C) (he : ∑ i : Fin k, e i = Rainbow.Cuts.edges x + C)
+  (hg : ∀ (i : Fin k), e i < Rainbow.Cuts.top k r ∨ Rainbow.Cuts.big k r ≤ e i)
+  (hpot : ↑(Rainbow.Cuts.big k r) * (Real.log ↑X - Real.log ↑x) ≤ 16 * ↑C) : Rainbow.Cuts.add x P e
+'Rainbow.Cuts.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.mass_le {k r : ℕ} {e : Rainbow.Cuts.Money k} : Rainbow.Cuts.mass r e ≤ ∑ i : Fin k, e i
+'Rainbow.Cuts.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.total_le {k r : ℕ} {e : Rainbow.Cuts.Money k} :
+  ∑ i : Fin k, e i ≤ Rainbow.Cuts.mass r e + k * Rainbow.Cuts.big k r
+'Rainbow.Cuts.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.mass_spend {k r d : ℕ} {e : Rainbow.Cuts.Money k} {i : Fin k} (hi : e i < Rainbow.Cuts.big k r) :
+  Rainbow.Cuts.mass r (Rainbow.Cuts.spend e i d) = Rainbow.Cuts.mass r e
+'Rainbow.Cuts.mass_spend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.stillLarge {k r x : ℕ} (hk : 1 ≤ k)
+  (h : 16 * (k * r) * (k * r) ≤ Rainbow.Cuts.edges x + k * Rainbow.Cuts.edges r) : 4 * k * r ≤ x
+'Rainbow.Cuts.stillLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.trim {k r x : ℕ} {e : Rainbow.Cuts.Money k} (hr : 64 ≤ r) (hk : r * r ≤ k)
+  (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (he : ∑ i : Fin k, e i = Rainbow.Cuts.edges x + k * Rainbow.Cuts.edges r)
+  (hm : 16 * (k * r) * (k * r) ≤ Rainbow.Cuts.mass r e) :
+  Rainbow.Cuts.add x (Rainbow.Cuts.many k r Rainbow.Cuts.emptyPool) e
+'Rainbow.Cuts.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.reserve {k r : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) (m p : ℕ)
+  (hmp : m + p = k) :
+  Rainbow.Cuts.ready (Rainbow.Cuts.add ((7 * k + m) * r) (Rainbow.Cuts.many p r Rainbow.Cuts.emptyPool))
+    (Rainbow.Cuts.edges ((7 * k + m) * r) + p * Rainbow.Cuts.edges r)
+'Rainbow.Cuts.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.exactOrder {k r : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) :
+  Rainbow.Cuts.ready (Rainbow.Plan (Rainbow.Cuts.top k r)) (Rainbow.Cuts.edges (Rainbow.Cuts.top k r))
+'Rainbow.Cuts.exactOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.extend {k m n : ℕ} (hm : 2 * k < m) (hn : m ≤ n)
+  (hp : Rainbow.Cuts.ready (Rainbow.Plan m) (Rainbow.Cuts.edges m)) :
+  Rainbow.Cuts.ready (Rainbow.Plan n) (Rainbow.Cuts.edges n)
+'Rainbow.Cuts.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cuts.parameters (k : ℕ) (hk : 1 ≤ k) (hl : 10000 ≤ Real.log ↑k) :
+  ∃ (r : ℕ),
+    64 ≤ r ∧ r * r ≤ k ∧ 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r ∧ ↑(Rainbow.Cuts.top k r) ≤ 800 * √(↑k ^ 3 / Real.log ↑k)
+'Rainbow.Cuts.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.upper :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (n : ℕ), 800 * √(↑k ^ 3 / Real.log ↑k) ≤ ↑n → ∀ (e : Fin k → ℕ), ∑ i : Fin k, e i = n.choose 2 → Rainbow.Plan n e
+'Rainbow.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.scale_large : Filter.Tendsto Rainbow.scale Filter.atTop Filter.atTop
+'Rainbow.scale_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.budget_of_divisors (R T U P D : ℕ) (hP : 1 ≤ P) (hD : 1 ≤ D) (hR : 18 * R ≤ P)
+  (hT : 24 * P * (3 * T + 1) ≤ D ^ 2) : ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Budget R T U k ⌊Rainbow.scale k / ↑D⌋₊
+'Rainbow.budget_of_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.eventual_budget (R T U : ℕ) :
+  ∃ (D : ℕ), 0 < D ∧ ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Budget R T U k ⌊Rainbow.scale k / ↑D⌋₊
+'Rainbow.eventual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_budget : ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Budget 5000 12 0 k ⌊Rainbow.scale k / 10000⌋₊
+'Rainbow.square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.strong_budget (R T U P D : ℕ) (hP : 1 ≤ P) (hD : 1 ≤ D) (hR : 18 * R ≤ P) (hT : 24 * P * (3 * T + 1) ≤ D ^ 2) :
+  ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.StrongBudget R T U k ⌊Rainbow.scale k / ↑D⌋₊
+'Rainbow.strong_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Realization.glue_sym.{u_1} {V : Type u_1} [DecidableEq V] {k : ℕ} {c d : V → V → Fin k}
+  (sc : ∀ (x y : V), c x y = c y x) (sd : ∀ (x y : V), d x y = d y x) (A : Finset V) (i : Fin k) (x y : V) :
+  Rainbow.Realization.glue A c d i x y = Rainbow.Realization.glue A c d i y x
+'Rainbow.Realization.glue_sym' depends on axioms: [propext, Quot.sound]
+Rainbow.Realization.glue_mass.{u_1} {V : Type u_1} [DecidableEq V] {k : ℕ} {A B : Finset V} (dis : Disjoint A B)
+  (c d : V → V → Fin k) (i j : Fin k) :
+  Rainbow.mass (Rainbow.Realization.glue A c d i) (A ∪ B) {j} =
+    Rainbow.mass c A {j} + Rainbow.mass d B {j} + 2 * if j = i then A.card * B.card else 0
+'Rainbow.Realization.glue_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Realization.glue_cycle.{u_1} {V : Type u_1} [DecidableEq V] {k : ℕ} {A B : Finset V} (c d : V → V → Fin k)
+  (i : Fin k) {l : ℕ} (cycle : Rainbow.RingIn (Rainbow.Realization.glue A c d i) (A ∪ B) ∅ l) :
+  Rainbow.RingIn c A ∅ l ∨ Rainbow.RingIn d B ∅ l
+'Rainbow.Realization.glue_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Realization.on_set.{u_1} {V : Type u_1} [DecidableEq V] {k n : ℕ} (hk : 1 ≤ k) {w : Fin k → ℕ}
+  (p : Rainbow.Plan n w) (S : Finset V) (hs : S.card = n) :
+  ∃ (c : V → V → Fin k),
+    (∀ (x y : V), c x y = c y x) ∧
+      (∀ (i : Fin k), Rainbow.mass c S {i} = 2 * w i) ∧ ∀ (l : ℕ), 3 ≤ l → ¬Rainbow.RingIn c S ∅ l
+'Rainbow.Realization.on_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.realize {k n : ℕ} (hk : 1 ≤ k) {w : Fin k → ℕ} (p : Rainbow.Plan n w) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    (∀ (x y : Fin n), c x y = c y x) ∧
+      (∀ (i : Fin k), Rainbow.mass c Finset.univ {i} = 2 * w i) ∧ ∀ (l : ℕ), 3 ≤ l → ¬Rainbow.RingIn c Finset.univ ∅ l
+'Rainbow.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.RingIn.copy.{u_1, u_2, u_3} {W : Type u_1} [DecidableEq W] {V : Type u_2} {C : Type u_3} {c : V → V → C}
+  {S : Finset V} {F : Finset C} {l : ℕ} (cy : Rainbow.RingIn c S F l) (hl : 3 ≤ l) (a : ℕ → W) (cl : a l = a 0)
+  (inj : Set.InjOn a ↑(Finset.range l)) : Rainbow.Copy c (Finset.image a (Finset.range l)) (Rainbow.ringEdges l a)
+'Rainbow.RingIn.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.family_budget (h : ℕ) (hh : 3 ≤ h) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    Rainbow.Budget (Rainbow.cutOff h ^ 2 + 20 * h ^ 3 + h) (8 * h ^ 3) h k
+      ⌊Rainbow.scale k / ↑(100 * h ^ 2 * Rainbow.cutOff h)⌋₊
+'Rainbow.family_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.pseudoforest_divisor.{u_1} {W : Type u_1} {X : Finset W} {E : Finset (W × W)} [DecidableEq W]
+  (p : Rainbow.Pseudoforest X E) (h : ℕ) (hh : 3 ≤ h) (hx : X.card ≤ h) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (N : ℕ), Rainbow.Universal X E k N → ⌊Rainbow.scale k / ↑(100 * h ^ 2 * Rainbow.cutOff h)⌋₊ < N
+'Rainbow.pseudoforest_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.pseudoforest_lower.{u_1} {W : Type u_1} {X : Finset W} {E : Finset (W × W)} [DecidableEq W]
+  (p : Rainbow.Pseudoforest X E) :
+  ∃ (D : ℕ), 0 < D ∧ ∀ᶠ (k : ℕ) in Filter.atTop, ∀ (N : ℕ), Rainbow.Universal X E k N → ⌊Rainbow.scale k / ↑D⌋₊ < N
+'Rainbow.pseudoforest_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_lower.{u_1} {W : Type u_1} [DecidableEq W] (a : ℕ → W) (cl : a 4 = a 0)
+  (inj : Set.InjOn a ↑(Finset.range 4)) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∀ (N : ℕ),
+      Rainbow.Universal (Finset.image a (Finset.range 4)) (Rainbow.ringEdges 4 a) k N → ⌊Rainbow.scale k / 10000⌋₊ < N
+'Rainbow.square_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.cyclic_upper.{u_1} {W : Type u_1} {X : Finset W} {E : Finset (W × W)} (cy : Rainbow.Cyclic X E) :
+  ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Universal X E k ⌈800 * Rainbow.scale k⌉₊
+'Rainbow.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.pseudoforest_threshold.{u_1} {W : Type u_1} {X : Finset W} {E : Finset (W × W)} [DecidableEq W]
+  (p : Rainbow.Pseudoforest X E) (cy : Rainbow.Cyclic X E) :
+  ∃ (c : ℝ),
+    0 < c ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ), IsLeast {n : ℕ | Rainbow.Universal X E k n} N ∧ c * Rainbow.scale k ≤ ↑N ∧ ↑N ≤ 801 * Rainbow.scale k
+'Rainbow.pseudoforest_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.cycle_threshold.{u_1} {W : Type u_1} [DecidableEq W] {l : ℕ} (hl : 3 ≤ l) (a : ℕ → W) (cl : a l = a 0)
+  (inj : Set.InjOn a ↑(Finset.range l)) :
+  ∃ (c : ℝ),
+    0 < c ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ),
+          IsLeast {n : ℕ | Rainbow.Universal (Finset.image a (Finset.range l)) (Rainbow.ringEdges l a) k n} N ∧
+            c * Rainbow.scale k ≤ ↑N ∧ ↑N ≤ 801 * Rainbow.scale k
+'Rainbow.cycle_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_threshold.{u_1} {W : Type u_1} [DecidableEq W] (a : ℕ → W) (cl : a 4 = a 0)
+  (inj : Set.InjOn a ↑(Finset.range 4)) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    ∃ (N : ℕ),
+      IsLeast {n : ℕ | Rainbow.Universal (Finset.image a (Finset.range 4)) (Rainbow.ringEdges 4 a) k n} N ∧
+        Rainbow.scale k / 10000 < ↑N ∧ ↑N ≤ 801 * Rainbow.scale k
+'Rainbow.square_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.copy_iff.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {X : Finset W} {G : W → W → Prop}
+  {E : Finset (W × W)} {c : V → V → C} (cov : Rainbow.Graph.Covers G X E) (ori : Rainbow.Graph.Oriented E)
+  (sc : ∀ (x y : V), c x y = c y x) : Rainbow.Graph.Copy c X G ↔ Rainbow.Copy c X E
+'Rainbow.Graph.copy_iff' depends on axioms: [propext, Quot.sound]
+Rainbow.Graph.universal_iff.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {E : Finset (W × W)}
+  (cov : Rainbow.Graph.Covers G X E) (ori : Rainbow.Graph.Oriented E) (k N : ℕ) :
+  Rainbow.Graph.Universal X G k N ↔ Rainbow.Universal X E k N
+'Rainbow.Graph.universal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.threshold.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (small : Rainbow.Graph.Sparse G X)
+  (cy : Rainbow.Graph.HasCycle G X) :
+  ∃ (d : ℝ),
+    0 < d ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ),
+          IsLeast {n : ℕ | Rainbow.Graph.Universal X G k n} N ∧ d * Rainbow.scale k ≤ ↑N ∧ ↑N ≤ 801 * Rainbow.scale k
+'Rainbow.Graph.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.edge_insert.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableRel G] [DecidableEq W]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) {x : W} (fresh : x ∉ X) :
+  Rainbow.Graph.twiceEdges G (insert x X) = Rainbow.Graph.twiceEdges G X + 2 * (Finset.filter (G x) X).card
+'Rainbow.Graph.edge_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.connected_sparse.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (conn : Rainbow.Graph.Connected G X)
+  (equal : Rainbow.Graph.twiceEdges G X = 2 * X.card) : Rainbow.Graph.Sparse G X
+'Rainbow.Graph.connected_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.dense_cycle.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (ne : X.Nonempty)
+  (dense : 2 * X.card ≤ Rainbow.Graph.twiceEdges G X) : Rainbow.Graph.HasCycle G X
+'Rainbow.Graph.dense_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.unicyclic_threshold.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (conn : Rainbow.Graph.Connected G X)
+  (equal : Rainbow.Graph.twiceEdges G X = 2 * X.card) :
+  ∃ (d : ℝ),
+    0 < d ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ),
+          IsLeast {n : ℕ | Rainbow.Graph.Universal X G k n} N ∧ d * Rainbow.scale k ≤ ↑N ∧ ↑N ≤ 801 * Rainbow.scale k
+'Rainbow.Graph.unicyclic_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.any_budget {k n : ℕ} (hk : 1 ≤ k) (w : Fin k → ℕ) (ws : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    (∀ (x y : Fin n), c x y = c y x) ∧ ∀ (i : Fin k), Rainbow.mass c Finset.univ {i} = 2 * w i
+'Rainbow.any_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.witness {R T U k n : ℕ} (hk : 1 ≤ k) (hb : Rainbow.Budget R T U k n) :
+  ∃ (w : Fin k → ℕ),
+    ∑ i : Fin k, w i = n.choose 2 ∧
+      (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+        ∀ (c : Fin n → Fin n → Fin k),
+          Rainbow.Matches w c →
+            ∃ (B : Finset (Fin k)) (b : ℕ) (A : ℕ),
+              Rainbow.Caps c Finset.univ B b A ∧
+                2 * (↑R * ↑b ^ 2 + ↑T * ↑A * (1 + Real.log ↑n) + ↑U * ↑n) < ↑(Rainbow.mass c Finset.univ B)
+'Rainbow.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.square_witness :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    let n := ⌊Rainbow.scale k / 10000⌋₊;
+    ∃ (w : Fin k → ℕ),
+      ∑ i : Fin k, w i = n.choose 2 ∧
+        (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+          ∀ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c → Rainbow.RingIn c Finset.univ ∅ 4
+'Rainbow.square_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.simultaneous.{u_1} (h : ℕ) (hh : 3 ≤ h) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    let n := ⌊Rainbow.scale k / (10000 * ↑h ^ 6)⌋₊;
+    ∃ (w : Fin k → ℕ),
+      ∑ i : Fin k, w i = n.choose 2 ∧
+        (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+          ∀ (c : Fin n → Fin n → Fin k),
+            Rainbow.Matches w c →
+              ∀ (W : Type u_1) (X : Finset W) (G : W → W → Prop) [inst : DecidableRel G],
+                X.card ≤ h →
+                  (∀ (x y : W), G x y → G y x) →
+                    (∀ (x : W), ¬G x x) → Rainbow.Graph.Sparse G X → Rainbow.Graph.Copy c X G
+'Rainbow.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.fourth (k : ℕ) : Rainbow.Canopy.rate k ^ 4 = ↑k ^ 5
+'Rainbow.Canopy.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.fan_distribute (k n b : ℕ) (hk : 1 ≤ k) (hn : 2 * k ≤ n) (hb : b ≤ k) :
+  ∃ (w : Fin k → ℕ) (B : Finset (Fin k)),
+    ∑ i : Fin k, w i = n.choose 2 ∧ (∀ (i : Fin k), w i ≤ n ^ 2 / k + 1) ∧ (∀ i ∈ B, w i ≤ b) ∧ ∑ i ∈ B, w i = k / 2 * b
+'Rainbow.Canopy.fan_distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Canopy.forcing (d : ℕ) :
+  ∃ (L : ℕ),
+    0 < L ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (n : ℕ),
+          Rainbow.Canopy.rate k ≤ ↑L * ↑n ∧
+            ∃ (w : Fin k → ℕ),
+              ∑ i : Fin k, w i = n.choose 2 ∧
+                (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+                  ∀ (c : Fin n → Fin n → Fin k),
+                    Rainbow.Matches w c → ∃ (x : Fin n) (y : Fin n), Rainbow.Canopy.Deep c d x (d + 1) y
+'Rainbow.Canopy.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.two_embed.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {S : Finset W} {a b : W}
+  {G : W → W → Prop} {c : V → V → C} {x y : V} {d : ℕ} [DecidableEq W] (sc : ∀ (x y : V), c x y = c y x)
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (ha : a ∈ S) (hb : b ∈ S) (ne : a ≠ b)
+  (avoid : ∀ x ∈ S, G x a → G x b → False) (thin : Rainbow.Defect.ThinRest G S a b) (xy : x ≠ y)
+  (supply : Rainbow.Defect.Supply c d x y) (size : S.card ^ 2 ≤ d) : Rainbow.Graph.Copy c S G
+'Rainbow.Defect.two_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.powerScale_pow (k : ℕ) : Rainbow.Defect.powerScale k ^ 22 = ↑k ^ 23
+'Rainbow.Defect.powerScale_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.force_pair (d : ℕ) :
+  ∃ (L : ℕ),
+    0 < L ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (n : ℕ),
+          Rainbow.Defect.powerScale k ≤ ↑L * ↑n ∧
+            ∃ (w : Fin k → ℕ),
+              ∑ i : Fin k, w i = n.choose 2 ∧
+                (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+                  ∀ (c : Fin n → Fin n → Fin k),
+                    Rainbow.Matches w c → ∃ (x : Fin n) (z : Fin n), x ≠ z ∧ Rainbow.Defect.Supply c d x z
+'Rainbow.Defect.force_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.force_all.{u_1} (s : ℕ) :
+  ∃ (L : ℕ),
+    0 < L ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (n : ℕ),
+          Rainbow.Defect.powerScale k ≤ ↑L * ↑n ∧
+            ∃ (w : Fin k → ℕ),
+              ∑ i : Fin k, w i = n.choose 2 ∧
+                (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+                  ∀ (c : Fin n → Fin n → Fin k),
+                    Rainbow.Matches w c →
+                      ∀ (W : Type u_1) [inst : DecidableEq W] (G : W → W → Prop) (S : Finset W),
+                        (∀ (i j : W), G i j → G j i) →
+                          (∀ (i : W), ¬G i i) → Rainbow.Defect.TwoRoots G S → S.card ≤ s → Rainbow.Graph.Copy c S G
+'Rainbow.Defect.force_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.suffix.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (p : Rainbow.Cone.Pattern X G r M) (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x)
+  (S : Finset W) (sub : S ⊆ X) (n : 3 ≤ S.card) :
+  Rainbow.Graph.twiceEdges G S + 6 ≤ 4 * S.card ∧
+    (4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 →
+      ∃ (u : W), Rainbow.Cone.Centre S G u ∧ ∀ (a : W), (∀ y ∈ S, r a ≤ r y) → ∀ z ∈ S, M a z → z = u)
+'Rainbow.Cone.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.saturation.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (p : Rainbow.Cone.Pattern X G r M) (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x)
+  (S : Finset W) (sub : S ⊆ X) (n : 2 ≤ S.card) :
+  Rainbow.Graph.twiceEdges G S + 6 ≤ 4 * S.card ∧
+    (4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 → ∃ (u : W), Rainbow.Cone.Centre S G u)
+'Rainbow.Cone.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.clearing_dominates.{u_1} {W : Type u_1} [DecidableEq W] {S : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (tf : Rainbow.Defect.TriangleFree G S)
+  (size : 4 ≤ S.card) (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8) (p : Rainbow.Cone.Pattern S G r M) :
+  ∃ a ∈ S, ∃ b ∈ S, G a b ∧ Rainbow.Defect.ThinRest G S a b ∧ ∀ v ∈ S, v ≠ a → v ≠ b → G v a ∨ G v b
+'Rainbow.Defect.clearing_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.clearing.{u_1} {W : Type u_1} [DecidableEq W] {S : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (tf : Rainbow.Defect.TriangleFree G S)
+  (size : 4 ≤ S.card) (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8) (p : Rainbow.Cone.Pattern S G r M) :
+  ∃ a ∈ S, ∃ b ∈ S, G a b ∧ Rainbow.Defect.ThinRest G S a b
+'Rainbow.Defect.clearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.nested_cuts.{u_1} {W : Type u_1} {X : Finset W} {G M : W → W → Prop} {r : W → ℕ} [DecidableEq W]
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Cone.Pattern X G r M) :
+  Rainbow.Defect.NestedCuts G X
+'Rainbow.Defect.nested_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.deficit_budget.{u_1} {W : Type u_1} {X S : Finset W} {G : W → W → Prop} [DecidableEq W] [DecidableRel G]
+  (nest : Rainbow.Defect.NestedCuts G X) (sub : S ⊆ X) (size : 2 ≤ S.card) {d : ℕ}
+  (density : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 + 2 * d) :
+  ∃ Z ⊆ S,
+    Rainbow.Defect.Leaves G Z ∧
+      Rainbow.Defect.Leaves G (S \ Z) ∧
+        Z.card ≤ d + 1 ∧
+          (Rainbow.Defect.charged G S Z).card ≤ d + 2 ∧
+            (2 * S.card ≤ Rainbow.Graph.twiceEdges G S → (Rainbow.Defect.charged G S Z).card ≤ d + 1)
+'Rainbow.Defect.deficit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.peak_cut.{u_1} {W : Type u_1} {X : Finset W} {G M : W → W → Prop} {r : W → ℕ} [DecidableEq W]
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Cone.Pattern X G r M)
+  (size : 2 ≤ X.card) :
+  Rainbow.Defect.Leaves G X ∨
+    ∃ (t : W),
+      ∃ Z ⊆ X,
+        Rainbow.Defect.Account G X Z ∧
+          (∀ v ∈ X, v ∈ Z ↔ M t v) ∧
+            (∃ z ∈ X, z ∉ Z ∧ r t ≤ r z) ∧
+              ∀ x ∈ X, ∀ i ∈ X, ∀ j ∈ X, r x ≤ r i → r x ≤ r j → G x i → G x j → i ≠ j → r x ≤ r t
+'Rainbow.Defect.peak_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Rectangle.mem_live {k : ℕ} {w : Rainbow.Cuts.Money k} {i : Fin k} : i ∈ Rainbow.Rectangle.live w ↔ 0 < w i
+'Rainbow.Rectangle.mem_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Rectangle.total_live {k : ℕ} (w : Rainbow.Cuts.Money k) : ∑ i ∈ Rainbow.Rectangle.live w, w i = ∑ i : Fin k, w i
+'Rainbow.Rectangle.total_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Rectangle.debit {k : ℕ} {w : Rainbow.Cuts.Money k} {m q : ℕ} (hq : 0 < q) (hw : ∑ i : Fin k, w i = (m + 1) * q)
+  (hn : (Rainbow.Rectangle.live w).card ≤ m + 1) :
+  ∃ (i : Fin k) (j : Fin k) (d : ℕ) (v : Rainbow.Cuts.Money k),
+    d ≤ q ∧
+      ∑ a : Fin k, v a = m * q ∧
+        (Rainbow.Rectangle.live v).card ≤ m ∧
+          ∀ (a : Fin k), w a = (v a + if a = i then d else 0) + if a = j then q - d else 0
+'Rainbow.Rectangle.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Rectangle.fill.{u_1, u_2} {k : ℕ} {V : Type u_1} {W : Type u_2} [DecidableEq V] [DecidableEq W] (hk : 1 ≤ k)
+  {A : Finset V} {B : Finset W} {w : Rainbow.Cuts.Money k} (hb : 0 < B.card) (hw : ∑ i : Fin k, w i = A.card * B.card)
+  (hn : (Rainbow.Rectangle.live w).card ≤ A.card) : Rainbow.Rectangle.Rows A B w
+'Rainbow.Rectangle.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Unequal.debit.{u_1} {k b : ℕ} {I : Type u_1} {U : Finset I} {w : Rainbow.Cuts.Money k} {m : I → ℕ}
+  [DecidableEq I] (ne : U.Nonempty) (hb : 0 < b) (width : ∀ x ∈ U, b ≤ m x ∧ m x ≤ 2 * b)
+  (sum : ∑ i : Fin k, w i = ∑ x ∈ U, m x) (few : (Rainbow.Rectangle.live w).card ≤ U.card) :
+  ∃ x ∈ U,
+    ∃ (i : Fin k) (j : Fin k) (d : ℕ) (v : Rainbow.Cuts.Money k),
+      d ≤ b ∧
+        ∑ a : Fin k, v a = ∑ z ∈ U.erase x, m z ∧
+          (Rainbow.Rectangle.live v).card ≤ (U.erase x).card ∧
+            ∀ (a : Fin k), w a = (v a + if a = i then d else 0) + if a = j then m x - d else 0
+'Rainbow.Unequal.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Unequal.assign.{u_1} {k b : ℕ} {I : Type u_1} [DecidableEq I] {U : Finset I} {w : Rainbow.Cuts.Money k}
+  (hk : 1 ≤ k) (hb : 0 < b) (a : I → ℕ) (h : ∀ x ∈ U, a x ≤ b) (sum : ∑ i : Fin k, w i = ∑ x ∈ U, (a x + b))
+  (few : (Rainbow.Rectangle.live w).card ≤ U.card) :
+  ∃ (p : I → Fin k) (s : I → Fin k) (d : I → ℕ),
+    (∀ x ∈ U, d x ≤ b) ∧
+      ∀ (i : Fin k), w i = ∑ x ∈ U, ((if i = s x then d x else 0) + if i = p x then a x + b - d x else 0)
+'Rainbow.Unequal.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Unequal.rows.{u_1} {k b : ℕ} {I : Type u_1} [DecidableEq I] {U : Finset I} {w : Rainbow.Cuts.Money k}
+  (hk : 1 ≤ k) (hb : 0 < b) (a : I → ℕ) (h : ∀ x ∈ U, a x ≤ b) (sum : ∑ i : Fin k, w i = ∑ x ∈ U, (a x + b))
+  (few : (Rainbow.Rectangle.live w).card ≤ U.card) :
+  ∃ (p : I → Fin k) (s : I → Fin k) (f : I → Fin b → Fin k),
+    (∀ (x : I) (y : Fin b), f x y = p x ∨ f x y = s x) ∧
+      ∀ (i : Fin k), w i = (∑ x ∈ U, if p x = i then a x else 0) + ∑ x ∈ U, ∑ y : Fin b, if f x y = i then 1 else 0
+'Rainbow.Unequal.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.simple (t : ℕ) :
+  (∀ (x y : Rainbow.Book.Node t), Rainbow.Book.adj t x y → Rainbow.Book.adj t y x) ∧
+    ∀ (x : Rainbow.Book.Node t), ¬Rainbow.Book.adj t x x
+'Rainbow.Book.simple' depends on axioms: [propext, Quot.sound]
+Rainbow.Book.diamond_graph (x y : Rainbow.Book.Node 2) :
+  Rainbow.Book.adj 2 x y ↔
+    x ≠ y ∧ ¬(x = Rainbow.Book.leaf 0 ∧ y = Rainbow.Book.leaf 1) ∧ ¬(x = Rainbow.Book.leaf 1 ∧ y = Rainbow.Book.leaf 0)
+'Rainbow.Book.diamond_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.from_pack.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {t : ℕ}
+  {x y : V} [Fintype V] (sc : ∀ (x y : V), c x y = c y x) (xy : x ≠ y) (h : Rainbow.Book.Pack c x y t) :
+  Rainbow.Graph.Copy c Finset.univ (Rainbow.Book.adj t)
+'Rainbow.Book.from_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.to_page.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {t : ℕ}
+  [Fintype V] (h : Rainbow.Graph.Copy c Finset.univ (Rainbow.Book.adj t)) (ht : 1 ≤ t) :
+  ∃ (x : V) (y : V) (v : V), x ≠ y ∧ Rainbow.Book.Page c x y v
+'Rainbow.Book.to_page' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.page_ring.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {x y v : V} [Fintype V] (sc : ∀ (x y : V), c x y = c y x) (xy : x ≠ y) (p : Rainbow.Book.Page c x y v) :
+  Rainbow.RingIn c Finset.univ ∅ 3
+'Rainbow.Book.page_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.extend.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {t : ℕ}
+  {x y v : V} {f : Fin t → V} (p : ∀ (i : Fin t), Rainbow.Book.Page c x y (f i))
+  (d : ∀ (i j : Fin t), i ≠ j → Disjoint (Rainbow.Book.inks c x y (f i)) (Rainbow.Book.inks c x y (f j)))
+  (u : Rainbow.Book.Page c x y v)
+  (g : ∀ (i : Fin t), Disjoint (Rainbow.Book.inks c x y v) (Rainbow.Book.inks c x y (f i))) :
+  Rainbow.Book.Pack c x y (t + 1)
+'Rainbow.Book.extend' depends on axioms: [propext, Quot.sound]
+Rainbow.Book.transversal.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {t : ℕ} {x y : V} (bad : ¬Rainbow.Book.Pack c x y t) :
+  ∃ (L : Finset C), L.card ≤ 2 * (t - 1) ∧ ∀ (v : V), Rainbow.Book.Page c x y v → c x v ∈ L ∨ c y v ∈ L
+'Rainbow.Book.transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.spine_cover.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {t : ℕ} [Fintype V] (sc : ∀ (x y : V), c x y = c y x) (bad : ¬Rainbow.Graph.Copy c Finset.univ (Rainbow.Book.adj t))
+  (S : Finset V) : Nonempty (Rainbow.Book.Cover c S (2 * (t - 1) + 1))
+'Rainbow.Book.spine_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.crossing.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  [Fintype V] (sc : ∀ (x y : V), c x y = c y x) (bad : ¬Rainbow.Graph.Copy c Finset.univ (Rainbow.Book.adj 2))
+  (S : Finset V) : Rainbow.Book.Intersect c S
+'Rainbow.Book.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.Touch.flip.{u_2} {C : Type u_2} [DecidableEq C] {d i j a b : C} (h : Rainbow.Book.Touch d i j a b) :
+  Rainbow.Book.Touch d i j b a
+'Rainbow.Book.Touch.flip' does not depend on any axioms
+Rainbow.Book.no_three.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {t : ℕ}
+  [Fintype V] (shield : Rainbow.Book.Shield c Finset.univ) (ht : 3 ≤ t) :
+  ¬Rainbow.Graph.Copy c Finset.univ (Rainbow.Book.adj t)
+'Rainbow.Book.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.paint_sym.{u_2, u_3, u_4, u_5} {C : Type u_2} [DecidableEq C] {X : Type u_3} {Y : Type u_4} {I : Type u_5}
+  [LinearOrder X] [LinearOrder I] (p : X → C) (v' : Y → I) (q' : I → C) (f : X → Y → C) (x y : X ⊕ Y) :
+  Rainbow.Book.paint p v' q' f x y = Rainbow.Book.paint p v' q' f y x
+'Rainbow.Book.paint_sym' depends on axioms: [propext, Quot.sound]
+Rainbow.Book.protected_paint.{u_2, u_3, u_4, u_5} {C : Type u_2} [DecidableEq C] {X : Type u_3} {Y : Type u_4}
+  {I : Type u_5} [LinearOrder X] [LinearOrder I] {p : X → C} {u : X → I} {v' : Y → I} {d : Y → C} {f : X → Y → C}
+  [Fintype X] [Fintype Y] (h : Rainbow.Book.Format u v' p d f) (q' : I → C) :
+  Rainbow.Book.Shield (Rainbow.Book.paint p v' q' f) Finset.univ
+'Rainbow.Book.protected_paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.mass_eq.{u_4} {k : ℕ} {V : Type u_4} [Fintype V] [DecidableEq V] (c : V → V → Fin k) (j : Fin k) :
+  Rainbow.mass c Finset.univ {j} = ∑ x : V, ∑ y : V, Rainbow.Book.hits j c x y
+'Rainbow.Book.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.twice_forward.{u_1} {X : Type u_1} [Fintype X] [LinearOrder X] (f : X → X → ℕ)
+  (sym : ∀ (x y : X), f x y = f y x) :
+  (∑ x : X, ∑ y : X, if x ≠ y then f x y else 0) = 2 * ∑ x : X, ∑ y : X, if x < y then f x y else 0
+'Rainbow.Book.twice_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.internal.{u_1, u_3} {k : ℕ} {X : Type u_1} {I : Type u_3} [Fintype X] [LinearOrder X] [Fintype I]
+  [LinearOrder I] (g : X → I) (p : I → Fin k) (j : Fin k) :
+  ∑ x : X, ∑ y : X, Rainbow.Book.hits j (fun (a b : X) => p (min (g a) (g b))) x y =
+    2 * Rainbow.Book.bill Finset.univ (Rainbow.Book.price g) p j
+'Rainbow.Book.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.total_price.{u_1, u_3} {X : Type u_1} {I : Type u_3} [Fintype X] [LinearOrder X] [Fintype I]
+  [LinearOrder I] (g : X → I) : ∑ i : I, Rainbow.Book.price g i = Rainbow.Cuts.edges (Fintype.card X)
+'Rainbow.Book.total_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.price_cap.{u_1, u_3} {X : Type u_1} {I : Type u_3} [Fintype X] [LinearOrder X] [Fintype I] [LinearOrder I]
+  (g : X → I) (i : I) : Rainbow.Book.price g i ≤ 2 * {x : X | g x = i}.card * Fintype.card X
+'Rainbow.Book.price_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.star_price.{u_1} {X : Type u_1} [Fintype X] [LinearOrder X] (x : X) :
+  Rainbow.Book.price (fun (x : X) => x) x = {y : X | x < y}.card
+'Rainbow.Book.star_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.pay.{u_3} {k : ℕ} {I : Type u_3} [Fintype I] [LinearOrder I] {R : ℕ} (hk : 1 ≤ k) (m : I → ℕ)
+  (w : Rainbow.Cuts.Money k) (U : Finset I) (up : ∀ x ∈ U, ∀ (y : I), x < y → y ∈ U)
+  (sum : ∑ i : Fin k, w i = ∑ x ∈ U, m x + R)
+  (ok : ∀ (Z : Finset I), (∀ x ∈ Z, ∀ (y : I), x < y → y ∈ Z) → ∀ x ∈ Z, k * m x ≤ ∑ z ∈ Z, m z + R) :
+  ∃ (p : I → Fin k) (w' : Rainbow.Cuts.Money k),
+    ∑ i : Fin k, w' i = R ∧ ∀ (i : Fin k), w i = Rainbow.Book.bill U m p i + w' i
+'Rainbow.Book.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.row_ok.{u_1} {k h K : ℕ} {X : Type u_1} [Fintype X] [LinearOrder X] (big : 64 * k ≤ K) (hh : h ≤ K)
+  (U : Finset X) (up : ∀ x ∈ U, ∀ (y : X), x < y → y ∈ U) (x : X) (hx : x ∈ U) :
+  k * Rainbow.Book.rowDue K h x ≤ ∑ y ∈ U, Rainbow.Book.rowDue K h y + K * K
+'Rainbow.Book.row_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.collect.{u_1, u_2, u_3} {k t h K : ℕ} {X : Type u_1} {Y : Type u_2} {I : Type u_3} [Fintype X]
+  [LinearOrder X] [Fintype I] [LinearOrder I] (hk : 1 ≤ k) (big : 64 * k ≤ K) (hh : h ≤ K) (ht : 1 ≤ t)
+  (htk : t * h = K) (ht2 : h = t * t) (ax : Fintype.card X = t * K) (v : Y → I) [Fintype Y] [LinearOrder Y]
+  (by' : Fintype.card Y = 2 * K) (fib : ∀ (i : I), {y : Y | v y = i}.card = 2 * h) {w : Rainbow.Cuts.Money k}
+  (hw : ∑ i : Fin k, w i = Rainbow.Cuts.edges (t * K + 2 * K)) :
+  ∃ (p : X → Fin k) (q : I → Fin k) (w' : Rainbow.Cuts.Money k),
+    ∑ i : Fin k, w' i = K * K ∧
+      ∀ (j : Fin k),
+        w j =
+          Rainbow.Book.bill Finset.univ (Rainbow.Book.price v) q j +
+            (Rainbow.Book.bill Finset.univ (Rainbow.Book.rowDue K h) p j + w' j)
+'Rainbow.Book.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.paint_mass.{u_1, u_2, u_3} {k : ℕ} {X : Type u_1} {Y : Type u_2} {I : Type u_3} [Fintype X] [Fintype Y]
+  [LinearOrder X] [LinearOrder Y] [LinearOrder I] [Fintype I] (p : X → Fin k) (v : Y → I) (q : I → Fin k)
+  (f : X → Y → Fin k) (j : Fin k) :
+  Rainbow.mass (Rainbow.Book.paint p v q f) Finset.univ {j} =
+    2 * Rainbow.Book.bill Finset.univ (Rainbow.Book.price fun (x : X) => x) p j +
+        2 * Rainbow.Book.bill Finset.univ (Rainbow.Book.price v) q j +
+      2 * ∑ x : X, ∑ y : Y, if f x y = j then 1 else 0
+'Rainbow.Book.paint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Book.paired {k t h K : ℕ} (hk : 1 ≤ k) (big : 64 * k ≤ K) (htk : t * h = K)
+  (p : Rainbow.Book.Points t K → Fin k) (w : Rainbow.Cuts.Money k) (hw : ∑ j : Fin k, w j = K * K) :
+  ∃ (d : Rainbow.Book.Columns t h → Fin k) (g : Rainbow.Book.Points t K → Rainbow.Book.Columns t h → Fin k),
+    Rainbow.Book.Format Prod.fst Prod.fst p d g ∧
+      ∀ (j : Fin k),
+        ((∑ x : Rainbow.Book.Points t K, ∑ y : Rainbow.Book.Columns t h, if g x y = j then 1 else 0) +
+            ∑ x : Rainbow.Book.Points t K, if p x = j then h else 0) =
+          w j + ∑ x : Rainbow.Book.Points t K, if p x = j then 2 * K else 0
+'Rainbow.Book.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Unequal.construct {k b : ℕ} (hk : 1 ≤ k) (hb : 0 < b) (size : k ≤ b + 1) (w : Rainbow.Cuts.Money k)
+  (sum : ∑ i : Fin k, w i = Rainbow.Cuts.edges (k + b)) :
+  ∃ (p : Fin k → Fin k) (s : Fin k → Fin k) (q : Fin b → Fin k) (f : Fin k → Fin b → Fin k),
+    (∀ (x : Fin k) (y : Fin b), f x y = p x ∨ f x y = s x) ∧
+      ∀ (i : Fin k), Rainbow.mass (Rainbow.Book.paint p (fun (y : Fin b) => y) q f) Finset.univ {i} = 2 * w i
+'Rainbow.Unequal.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Unequal.transport.{u_1, u_2, u_3} {U : Type u_1} {V : Type u_2} {C : Type u_3} [Fintype U] [Fintype V]
+  [DecidableEq U] [DecidableEq V] [DecidableEq C] (e : V ≃ U) (c : U → U → C) (i : C) :
+  Rainbow.mass (fun (x y : V) => c (e x) (e y)) Finset.univ {i} = Rainbow.mass c Finset.univ {i}
+'Rainbow.Unequal.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Nested.allocate {k b : ℕ} (hk : 1 ≤ k) (size : k ≤ b) (w : Rainbow.Cuts.Money k)
+  (sum : ∑ i : Fin k, w i = Rainbow.Cuts.edges (k + b)) :
+  ∃ (p : Fin k → Fin k) (s : Fin k → Fin k) (q : Fin b → Fin k) (d : Fin k → ℕ),
+    Monotone d ∧
+      ∀ (j : Fin k),
+        Rainbow.mass (Rainbow.Book.paint p (fun (y : Fin b) => y) q (Rainbow.Nested.stripe p s d)) Finset.univ {j} =
+          2 * w j
+'Rainbow.Nested.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.copy_of_degrees.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} [Fintype V] [Nonempty V]
+  [DecidableEq V] [DecidableEq C] (X : Finset W) (G : W → W → Prop) (loop : ∀ (x : W), ¬G x x) (c : V → V → C)
+  (sc : ∀ (x y : V), c x y = c y x) (b : ℕ) (localBound : ∀ (x : V) (i : C), (Rainbow.nbr c Finset.univ {i} x).card ≤ b)
+  (big : X.card ^ 4 * (b + 1) < Fintype.card V) : Rainbow.Graph.Copy c X G
+'Rainbow.Graph.copy_of_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.linear_lower.{u_1} {W : Type u_1} (X : Finset W) (G : W → W → Prop) (loop : ∀ (x : W), ¬G x x) :
+  ∃ (D : ℕ), 0 < D ∧ ∀ᶠ (k : ℕ) in Filter.atTop, ∀ (N : ℕ), Rainbow.Graph.Universal X G k N → k ≤ D * N
+'Rainbow.Graph.linear_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.OrderedSplit.split.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (p : Rainbow.Graph.OrderedSplit X G) : Rainbow.Graph.Split X G
+'Rainbow.Graph.OrderedSplit.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.ordered_of_copy.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {k b : ℕ}
+  {p s : Fin k → Fin k} {q : Fin b → Fin k} {f : Fin k → Fin b → Fin k}
+  (cols : ∀ (x : Fin k) (y : Fin b), f x y = p x ∨ f x y = s x) (sym : ∀ (x y : W), G x y → G y x)
+  (cp : Rainbow.Graph.Copy (Rainbow.Book.paint p (fun (y : Fin b) => y) q f) X G) : Rainbow.Graph.OrderedSplit X G
+'Rainbow.Graph.ordered_of_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.simultaneous_ordered.{u_2} {k n : ℕ} (hk : 1 ≤ k) (hn : 2 * k ≤ n + 1) (hn' : 2 ≤ n) (w : Fin k → ℕ)
+  (sum : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Matches w c ∧
+      ∀ (U : Type u_2) [inst : DecidableEq U] (Y : Finset U) (H : U → U → Prop),
+        (∀ (x y : U), H x y → H y x) → Rainbow.Graph.Copy c Y H → Rainbow.Graph.OrderedSplit Y H
+'Rainbow.Graph.simultaneous_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.ordered_upper.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {k : ℕ}
+  (sym : ∀ (x y : W), G x y → G y x) (bad : ¬Rainbow.Graph.OrderedSplit X G) (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal X G k (max 2 (2 * k - 1))
+'Rainbow.Graph.ordered_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Graph.ordered_threshold.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (bad : ¬Rainbow.Graph.OrderedSplit X G) :
+  ∃ (D : ℕ),
+    0 < D ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ), IsLeast {n : ℕ | Rainbow.Graph.Universal X G k n} N ∧ k ≤ D * N ∧ N ≤ 2 * k - 1
+'Rainbow.Graph.ordered_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.pattern_of_copy.{u_1} {k b : ℕ} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {d : Fin k → ℕ}
+  {p s : Fin k → Fin k} {q : Fin b → Fin k} (mono : Monotone d)
+  (cp : Rainbow.Graph.Copy (Rainbow.Book.paint p (fun (y : Fin b) => y) q (Rainbow.Nested.stripe p s d)) X G) :
+  ∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Cone.Pattern X G r M
+'Rainbow.Cone.pattern_of_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.simultaneous.{u_2} {k n : ℕ} (hk : 1 ≤ k) (hn : 2 * k ≤ n) (w : Fin k → ℕ)
+  (sum : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Matches w c ∧
+      ∀ (A : Type u_2) [inst : DecidableEq A] (S : Finset A) (H : A → A → Prop),
+        Rainbow.Graph.Copy c S H → ∃ (r : A → ℕ) (M : A → A → Prop), Rainbow.Cone.Pattern S H r M
+'Rainbow.Cone.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.exclude.{u_1} {k : ℕ} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (bad : ¬∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Cone.Pattern X G r M) (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal X G k (2 * k)
+'Rainbow.Cone.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.threshold.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop} (loop : ∀ (x : W), ¬G x x)
+  (bad : ¬∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Cone.Pattern X G r M) : Rainbow.Cone.Linear X G
+'Rainbow.Cone.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Cone.noncone.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) {S : Finset W} (sub : S ⊆ X) (size : 2 ≤ S.card)
+  (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6) (no : ¬∃ (u : W), Rainbow.Cone.Centre S G u) :
+  Rainbow.Cone.Linear X G
+'Rainbow.Cone.noncone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.simultaneous_cuts.{u_2} {k n : ℕ} (hk : 1 ≤ k) (hn : 2 * k ≤ n) (w : Fin k → ℕ)
+  (sum : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Matches w c ∧
+      ∀ (A : Type u_2) [inst : DecidableEq A] (T : Finset A) (J : A → A → Prop) [inst_1 : DecidableRel J],
+        (∀ (i j : A), J i j → J j i) → (∀ (i : A), ¬J i i) → Rainbow.Graph.Copy c T J → Rainbow.Defect.NestedCuts J T
+'Rainbow.Defect.simultaneous_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.failed_cuts.{u_1} {W : Type u_1} [DecidableEq W] {X S : Finset W} {G H : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (hl : ∀ (i : W), ¬H i i) (sub : S ⊆ X)
+  (inc : ∀ i ∈ S, ∀ j ∈ S, G i j → H i j) (bad : ¬Rainbow.Defect.NestedCuts G S) :
+  Rainbow.Cone.Linear X H ∧ ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X H k (2 * k)
+'Rainbow.Defect.failed_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.deficit_linear.{u_1} {W : Type u_1} [DecidableEq W] {X S : Finset W} {G H : W → W → Prop}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (hl : ∀ (i : W), ¬H i i) (sub : S ⊆ X)
+  (inc : ∀ i ∈ S, ∀ j ∈ S, G i j → H i j) {d : ℕ} (size : d + 3 ≤ S.card)
+  (density : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 + 2 * d)
+  (reject :
+    ∀ Z ⊆ S,
+      Rainbow.Defect.Leaves G Z →
+        Rainbow.Defect.Leaves G (S \ Z) → Z.card ≤ d + 1 → (Rainbow.Defect.charged G S Z).card ≤ d + 1 → False) :
+  Rainbow.Cone.Linear X H ∧ ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X H k (2 * k)
+'Rainbow.Defect.deficit_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.deficit_two.{u_1} {W : Type u_1} [DecidableEq W] {X S : Finset W} {G H : W → W → Prop} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (hl : ∀ (i : W), ¬H i i) (sub : S ⊆ X)
+  (inc : ∀ i ∈ S, ∀ j ∈ S, G i j → H i j) (size : 5 ≤ S.card) (density : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 10)
+  (reject :
+    ∀ Z ⊆ S,
+      Rainbow.Defect.Leaves G Z →
+        Rainbow.Defect.Leaves G (S \ Z) → Z.card ≤ 3 → (Rainbow.Defect.charged G S Z).card ≤ 3 → False) :
+  Rainbow.Cone.Linear X H ∧ ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X H k (2 * k)
+'Rainbow.Defect.deficit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.pair_lower.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {S : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Defect.TwoRoots G S) :
+  ∃ (L : ℕ),
+    0 < L ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop, ∀ (N : ℕ), Rainbow.Graph.Universal S G k N → Rainbow.Defect.powerScale k < ↑L * ↑N
+'Rainbow.Defect.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.pair_gap.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {S : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Defect.TwoRoots G S)
+  (cy : Rainbow.Graph.HasCycle G S) : Rainbow.Defect.Gap G S
+'Rainbow.Defect.pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.Gap.super.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {S : Finset W}
+  (g : Rainbow.Defect.Gap G S) : Rainbow.Defect.Superlinear G S
+'Rainbow.Defect.Gap.super' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.Superlinear.excludes.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {S : Finset W}
+  (g : Rainbow.Defect.Superlinear G S) : ¬Rainbow.Defect.LinearGrowth G S
+'Rainbow.Defect.Superlinear.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.linear_of_two.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {S : Finset W}
+  (p : Rainbow.Cone.Linear S G) : Rainbow.Defect.LinearGrowth G S
+'Rainbow.Defect.linear_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.obstruction.{u_1} {W : Type u_1} [DecidableEq W] {G H : W → W → Prop} {S X : Finset W} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (hl : ∀ (i : W), ¬H i i) (sub : S ⊆ X)
+  (inc : ∀ i ∈ S, ∀ j ∈ S, G i j → H i j) (tf : Rainbow.Defect.TriangleFree G S) (size : 4 ≤ S.card)
+  (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8) (no : ¬Rainbow.Defect.Clears G S) :
+  Rainbow.Cone.Linear X H ∧ ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X H k (2 * k)
+'Rainbow.Defect.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Defect.boundary.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {S : Finset W} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (tf : Rainbow.Defect.TriangleFree G S)
+  (size : 4 ≤ S.card) (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8) :
+  (Rainbow.Defect.LinearGrowth G S ↔ ¬Rainbow.Defect.Clears G S) ∧
+    (Rainbow.Defect.Superlinear G S ↔ Rainbow.Defect.Clears G S) ∧
+      (Rainbow.Defect.Gap G S ↔ Rainbow.Defect.Clears G S) ∧
+        (Rainbow.Defect.Clears G S ↔ Rainbow.Defect.TwoRoots G S) ∧
+          (Rainbow.Defect.Clears G S ↔ ∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Cone.Pattern S G r M)
+'Rainbow.Defect.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.pattern_of_copy.{u_1} {k b : ℕ} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {d : Fin k → ℕ}
+  {p s : Fin k → Fin k} {q : Fin b → Fin k} (mono : Monotone d)
+  (cp : Rainbow.Graph.Copy (Rainbow.Book.paint p (fun (y : Fin b) => y) q (Rainbow.Overlap.flipRows✝ p s d)) X G) :
+  ∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Overlap.Back X G r M
+'Rainbow.Overlap.pattern_of_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.reverse_realization.{u_2} {k n : ℕ} (hk : 1 ≤ k) (hn : 2 * k ≤ n) (w : Fin k → ℕ)
+  (sum : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Matches w c ∧
+      ∀ (A : Type u_2) [inst : DecidableEq A] (S : Finset A) (H : A → A → Prop),
+        Rainbow.Graph.Copy c S H → ∃ (r : A → ℕ) (M : A → A → Prop), Rainbow.Overlap.Back S H r M
+'Rainbow.Overlap.reverse_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.bridge_pair.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {a b : W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Overlap.Bridge G X a b)
+  (thin : Rainbow.Defect.ThinRest G X a b) : Rainbow.Defect.TwoRoots G X
+'Rainbow.Overlap.bridge_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.apex_gap.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Overlap.Apex G X)
+  (cy : Rainbow.Graph.HasCycle G X) : Rainbow.Defect.Gap G X
+'Rainbow.Overlap.apex_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.extend_branches.{u_1} {W : Type u_1} [DecidableEq W] {X T U : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  {a b x : W} (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Overlap.Back X G r M)
+  (old : Rainbow.Overlap.Branches G T a b U) (fresh : x ∉ T) (safe : ∀ i ∈ U, ¬M i b) (low : ∀ i ∈ T, r x ≤ r i)
+  (cover : G x a ∨ G x b) (unmarked : G x a → G x b → ¬M x b)
+  (step : ∀ i ∈ T, G x i → (¬M x b → G x a) ∧ (G x b → M x b) ∧ ∀ j ∈ T, G x j → j = i) :
+  ∃ (V : Finset W), Rainbow.Overlap.Branches G (insert x T) a b V ∧ ∀ i ∈ V, ¬M i b
+'Rainbow.Overlap.extend_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Peak.left.{u_1} {W : Type u_1} {X : Finset W} {G M : W → W → Prop} {r : W → ℕ} {a b x t : W}
+  (h : Rainbow.Overlap.Peak G M r X t a b) (_hx : x ∈ X) (ex : ¬M t x) : r x < r b
+'Rainbow.Overlap.Peak.left' depends on axioms: [propext, Quot.sound]
+Rainbow.Overlap.shape.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 2 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) (p : Rainbow.Overlap.Back X G r M) :
+  Rainbow.Overlap.Apex G X ∨ Rainbow.Overlap.RootCut G X
+'Rainbow.Overlap.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.no_overlap.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (h : Rainbow.Overlap.NoSeparation G X) :
+  ¬Rainbow.Overlap.OverlapCut G X
+'Rainbow.Overlap.no_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.apex_clears.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (cy : Rainbow.Graph.HasCycle G X) (h : Rainbow.Overlap.Apex G X) :
+  Rainbow.Defect.Clears G X
+'Rainbow.Overlap.apex_clears' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.good_gap.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (cy : Rainbow.Graph.HasCycle G X)
+  (g : Rainbow.Overlap.Positive G X) : Rainbow.Defect.Gap G X
+'Rainbow.Overlap.good_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.derives.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {P : Prop}
+  (pos : P → Rainbow.Defect.Gap G X) (neg : ¬P → Rainbow.Defect.LinearGrowth G X) : Rainbow.Overlap.Decides G X P
+'Rainbow.Overlap.derives' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.start_linear.{u_1} {W : Type u_1} {G : W → W → Prop} {X : Finset W} {d : ℕ} (loop : ∀ (i : W), ¬G i i)
+  (h : ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X G k (d * k)) : Rainbow.Defect.LinearGrowth G X
+'Rainbow.Overlap.start_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.get_back.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {k : ℕ} (hk : 1 ≤ k)
+  (bad : ¬Rainbow.Graph.Universal X G k (2 * k)) : ∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Overlap.Back X G r M
+'Rainbow.Overlap.get_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.simple_good.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (loop : ∀ (i : W), ¬G i i) (h : Rainbow.Overlap.SimpleTest G X) : Rainbow.Overlap.Positive G X
+'Rainbow.Overlap.simple_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.inverse.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {k : ℕ} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 4 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) (hk : 1 ≤ k) (bad : ¬Rainbow.Graph.Universal X G k (2 * k)) :
+  Rainbow.Defect.Clears G X ∧ (Rainbow.Overlap.SimpleTest G X ∨ Rainbow.Overlap.OverlapCut G X)
+'Rainbow.Overlap.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.no_clear.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 4 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) (no : ¬Rainbow.Defect.Clears G X) :
+  Rainbow.Defect.LinearGrowth G X ∧ ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X G k (2 * k)
+'Rainbow.Overlap.no_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.boundary.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 4 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8)
+  (lim : Rainbow.Overlap.OverlapCut G X → Rainbow.Overlap.SimpleTest G X) :
+  Rainbow.Overlap.Decides G X (Rainbow.Overlap.SimpleTest G X)
+'Rainbow.Overlap.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.clean_boundary.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} [DecidableRel G]
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 4 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) (h : Rainbow.Overlap.NoSeparation G X) :
+  Rainbow.Overlap.Decides G X (Rainbow.Overlap.SimpleTest G X)
+'Rainbow.Overlap.clean_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.build_back.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i)
+  (p : Rainbow.Overlap.Apex G X ∨ Rainbow.Overlap.RootCut G X) :
+  ∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Overlap.Back X G r M
+'Rainbow.Overlap.build_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.back_iff.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (size : 2 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) :
+  (∃ (r : W → ℕ) (M : W → W → Prop), Rainbow.Overlap.Back X G r M) ↔
+    Rainbow.Overlap.Apex G X ∨ Rainbow.Overlap.RootCut G X
+'Rainbow.Overlap.back_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.highest.{u_1} {W : Type u_1} [DecidableEq W] {G M : W → W → Prop} {r : W → ℕ} {X S : Finset W}
+  [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (p : Rainbow.Overlap.Back X G r M)
+  (sub : S ⊆ X) (size : 3 ≤ S.card) (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6) :
+  ∃ (a : W), Rainbow.Overlap.Highest G X S r a
+'Rainbow.Overlap.highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.maxima_linear.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (no : ¬Rainbow.Overlap.Maxima G X) :
+  Rainbow.Defect.LinearGrowth G X ∧ ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal X G k (2 * k)
+'Rainbow.Overlap.maxima_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.identify.{u_1} {W : Type u_1} {G : W → W → Prop} {r : W → ℕ} {X A B : Finset W} {i a b : W}
+  (sym : ∀ (x y : W), G x y → G y x) (u : A ⊆ X) (v : B ⊆ X) (ha : Rainbow.Overlap.Highest G X A r a)
+  (hb : Rainbow.Overlap.Highest G X B r b) (ca : i ∈ A) (cb : i ∈ B) (da : i ≠ a) (db : i ≠ b) : a = b
+'Rainbow.Overlap.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.separated_no_clear.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B X : Finset W}
+  (sym : ∀ (x y : W), G x y → G y x) (u : A ⊆ X) (v : B ⊆ X) (dis : Disjoint A B) (sep : ∀ x ∈ A, ∀ y ∈ B, ¬G x y)
+  (fa : ¬Rainbow.Defect.Leaves G A) (fb : ¬Rainbow.Defect.Leaves G B) : ¬Rainbow.Defect.Clears G X
+'Rainbow.Overlap.separated_no_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.glue_leaves.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B : Finset W} {c : W}
+  (sep : ∀ x ∈ A.erase c, ∀ y ∈ B.erase c, ¬G x y) (fa : Rainbow.Defect.Leaves G (A.erase c))
+  (fb : Rainbow.Defect.Leaves G (B.erase c)) : Rainbow.Defect.Leaves G ((A ∪ B).erase c)
+'Rainbow.Overlap.glue_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.noncentre_remains.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A : Finset W} {c : W}
+  [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (ha : c ∈ A)
+  (dense : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6) (miss : ¬Rainbow.Cone.Centre A G c) :
+  ¬Rainbow.Defect.Leaves G (A.erase c)
+'Rainbow.Overlap.noncentre_remains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.glue_obstruction.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B : Finset W} {c : W}
+  [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (inter : A ∩ B = {c})
+  (sep : ∀ x ∈ A.erase c, ∀ y ∈ B.erase c, ¬G x y) (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6)
+  (db : 4 * B.card ≤ Rainbow.Graph.twiceEdges G B + 6) (na : ¬Rainbow.Cone.Centre A G c)
+  (nb : ¬Rainbow.Cone.Centre B G c) : ¬Rainbow.Defect.Clears G (A ∪ B)
+'Rainbow.Overlap.glue_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.glue_count.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B : Finset W} {c : W}
+  [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (inter : A ∩ B = {c})
+  (sep : ∀ x ∈ A.erase c, ∀ y ∈ B.erase c, ¬G x y) :
+  Rainbow.Graph.twiceEdges G (A ∪ B) = Rainbow.Graph.twiceEdges G A + Rainbow.Graph.twiceEdges G B ∧
+    (A ∪ B).card + 1 = A.card + B.card
+'Rainbow.Overlap.glue_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.glue_dense.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B : Finset W} {c : W}
+  [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (inter : A ∩ B = {c})
+  (sep : ∀ x ∈ A.erase c, ∀ y ∈ B.erase c, ¬G x y) (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6)
+  (db : 4 * B.card ≤ Rainbow.Graph.twiceEdges G B + 6) : 4 * (A ∪ B).card ≤ Rainbow.Graph.twiceEdges G (A ∪ B) + 8
+'Rainbow.Overlap.glue_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.slot_centre.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A X : Finset W} {s : W → Bool}
+  {r : W → ℕ} [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x)
+  (p : Rainbow.Joint.Slot X G s r) (u : A ⊆ X) (n : 3 ≤ A.card) (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6) :
+  ∃ (a : W), Rainbow.Cone.Centre A G a ∧ s a = false ∧ ∀ v ∈ A, s v = false → v = a
+'Rainbow.Overlap.slot_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.glue_slot.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B X : Finset W} {c : W}
+  {s : W → Bool} {r : W → ℕ} [DecidableRel G] (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x)
+  (p : Rainbow.Joint.Slot X G s r) (u : A ⊆ X) (v : B ⊆ X) (ca : c ∈ A) (cb : c ∈ B) (ha : 3 ≤ A.card) (hb : 3 ≤ B.card)
+  (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6) (db : 4 * B.card ≤ Rainbow.Graph.twiceEdges G B + 6) :
+  Rainbow.Cone.Centre A G c ∧ Rainbow.Cone.Centre B G c ∨
+    (∃ (a : W), Rainbow.Cone.Centre A G a ∧ a ≠ c) ∧ ∃ (b : W), Rainbow.Cone.Centre B G b ∧ b ≠ c
+'Rainbow.Overlap.glue_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.sym (i j : Rainbow.Overlap.Example.V) (h : Rainbow.Overlap.Example.G i j) :
+  Rainbow.Overlap.Example.G j i
+'Rainbow.Overlap.Example.sym' does not depend on any axioms
+Rainbow.Overlap.Example.loop (i : Rainbow.Overlap.Example.V) : ¬Rainbow.Overlap.Example.G i i
+'Rainbow.Overlap.Example.loop' does not depend on any axioms
+Rainbow.Overlap.Example.size :
+  Rainbow.Overlap.Example.X.card = 9 ∧ Rainbow.Graph.twiceEdges Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X = 28
+'Rainbow.Overlap.Example.size' depends on axioms: [propext, Quot.sound]
+Rainbow.Overlap.Example.parts :
+  Rainbow.Overlap.Example.A ∩ Rainbow.Overlap.Example.B = {8} ∧
+    Rainbow.Overlap.Example.A.card = 5 ∧
+      Rainbow.Overlap.Example.B.card = 5 ∧
+        Rainbow.Graph.twiceEdges Rainbow.Overlap.Example.G Rainbow.Overlap.Example.A = 14 ∧
+          Rainbow.Graph.twiceEdges Rainbow.Overlap.Example.G Rainbow.Overlap.Example.B = 14 ∧
+            (∀ x ∈ Rainbow.Overlap.Example.A.erase 8,
+                ∀ y ∈ Rainbow.Overlap.Example.B.erase 8, ¬Rainbow.Overlap.Example.G x y) ∧
+              (∀ (v : Rainbow.Overlap.Example.V),
+                  Rainbow.Cone.Centre Rainbow.Overlap.Example.A Rainbow.Overlap.Example.G v ↔ v = 6) ∧
+                ∀ (v : Rainbow.Overlap.Example.V),
+                  Rainbow.Cone.Centre Rainbow.Overlap.Example.B Rainbow.Overlap.Example.G v ↔ v = 7
+'Rainbow.Overlap.Example.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.triangles : ¬Rainbow.Defect.TriangleFree Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Example.triangles' depends on axioms: [propext, Quot.sound]
+Rainbow.Overlap.Example.blocked : ¬Rainbow.Defect.Clears Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Example.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.no_apex : ¬Rainbow.Overlap.Apex Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Example.no_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.slots :
+  Rainbow.Joint.Slot Rainbow.Overlap.Example.X Rainbow.Overlap.Example.G Rainbow.Overlap.Example.side Fin.val
+'Rainbow.Overlap.Example.slots' depends on axioms: [propext, Quot.sound]
+Rainbow.Overlap.Example.one_common :
+  6 ∈ Rainbow.Overlap.Example.X ∧
+    7 ∈ Rainbow.Overlap.Example.X ∧
+      ¬Rainbow.Overlap.Example.G 6 7 ∧
+        (∀ z ∈ Rainbow.Overlap.Example.X, Rainbow.Overlap.Example.G z 6 ∧ Rainbow.Overlap.Example.G z 7 ↔ z = 8) ∧
+          Rainbow.Defect.ThinRest Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X 6 7
+'Rainbow.Overlap.Example.one_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.degree : Rainbow.Graph.DegeneracyTwo Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Example.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.ordered : Rainbow.Graph.OrderedSplit Rainbow.Overlap.Example.X Rainbow.Overlap.Example.G
+'Rainbow.Overlap.Example.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Example.separation :
+  (Rainbow.Graph.OrderedSplit Rainbow.Overlap.Example.X Rainbow.Overlap.Example.G ∧
+      ∃ (s : Rainbow.Overlap.Example.V → Bool) (r : Rainbow.Overlap.Example.V → ℕ),
+        Rainbow.Joint.Slot Rainbow.Overlap.Example.X Rainbow.Overlap.Example.G s r) ∧
+    ¬Rainbow.Defect.Clears Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Example.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Joint.reserve {b k : ℕ} (hk : 1 ≤ k) (hb : 4 * k ≤ b) (w : Rainbow.Cuts.Money k)
+  (hw : ∑ i : Fin k, w i = Rainbow.Cuts.edges (b + 4 * k)) :
+  ∃ (p : Fin b → Fin k) (q : Fin (4 * k) → Fin k) (m : Rainbow.Cuts.Money k),
+    (∀ (x : Fin b), p x.rev = p x) ∧
+      ∑ i : Fin k, m i = 2 * k * b ∧
+        ∀ (i : Fin k),
+          w i =
+            Rainbow.Book.bill Finset.univ (Rainbow.Book.price fun (y : Fin (4 * k)) => y) q i +
+              ((Rainbow.Book.bill Finset.univ (Rainbow.Book.price fun (x : Fin b) => x) p i +
+                  ∑ x : Fin b, if p x = i then 2 * k else 0) +
+                m i)
+'Rainbow.Joint.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Joint.staircase {b k : ℕ} (hk : 1 ≤ k) (hb : 0 < b) (p : Fin b → Fin k) (hp : ∀ (x : Fin b), p x.rev = p x)
+  (w : Rainbow.Cuts.Money k) (hw : ∑ i : Fin k, w i = 2 * k * b) :
+  ∃ (u : Fin (4 * k) → ℕ) (d : Fin (4 * k) → Fin k),
+    Monotone u ∧
+      ∀ (j : Fin k),
+        (∑ x : Fin b, ∑ y : Fin (4 * k), if (if ↑x < u y then p x else d y) = j then 1 else 0) =
+          w j + ∑ x : Fin b, if p x = j then 2 * k else 0
+'Rainbow.Joint.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Joint.synchronize {k n : ℕ} (hk : 1 ≤ k) (hn : 8 * k ≤ n) (w : Rainbow.Cuts.Money k)
+  (hw : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Matches w c ∧
+      ∃ (s : Fin n → Bool) (r : Fin n → ℕ) (p : Fin n → Fin k) (q : Fin n → Fin k), Rainbow.Joint.Sync c s r p q
+'Rainbow.Joint.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Joint.pull_slot.{u_1, u_2, u_3} {V : Type u_1} {C : Type u_2} {W : Type u_3} {c : V → V → C} {s : V → Bool}
+  {r : V → ℕ} {p q : V → C} {X : Finset W} {G : W → W → Prop} (h : Rainbow.Joint.Sync c s r p q)
+  (cp : Rainbow.Graph.Copy c X G) : ∃ (t : W → Bool) (l : W → ℕ), Rainbow.Joint.Slot X G t l
+'Rainbow.Joint.pull_slot' depends on axioms: [propext, Quot.sound]
+Rainbow.Overlap.bridge_apex.{u_1} {W : Type u_1} [DecidableEq W] {G M : W → W → Prop} {r : W → ℕ} {X : Finset W}
+  {a b : W} [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 4 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) (p : Rainbow.Overlap.Bridge G X a b)
+  (pat : Rainbow.Cone.Pattern X G r M) : Rainbow.Overlap.Apex G X
+'Rainbow.Overlap.bridge_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.bridge_boundary.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {a b : W}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (size : 4 ≤ X.card)
+  (dense : 4 * X.card ≤ Rainbow.Graph.twiceEdges G X + 8) (p : Rainbow.Overlap.Bridge G X a b) :
+  Rainbow.Overlap.Decides G X (Rainbow.Overlap.Apex G X)
+'Rainbow.Overlap.bridge_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.together.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {k : ℕ} (hk : 1 ≤ k)
+  (bad : ¬Rainbow.Graph.Universal X G k (8 * k)) :
+  (∃ (l : W → ℕ) (M : W → W → Prop), Rainbow.Overlap.Back X G l M) ∧
+    ∃ (s : W → Bool) (r : W → ℕ), Rainbow.Joint.Slot X G s r
+'Rainbow.Overlap.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.centre_leaves.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {s : W → Bool} {r : W → ℕ}
+  {X A : Finset W} {c : W} (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i)
+  (p : Rainbow.Joint.Slot X G s r) (sub : A ⊆ X) (h : Rainbow.Cone.Centre A G c) : Rainbow.Defect.Leaves G (A.erase c)
+'Rainbow.Overlap.centre_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.block_inverse.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X A B : Finset W} {c : W} {k : ℕ}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (u : A ⊆ X) (v : B ⊆ X)
+  (inter : A ∩ B = {c}) (ha : 3 ≤ A.card) (hb : 3 ≤ B.card) (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6)
+  (db : 4 * B.card ≤ Rainbow.Graph.twiceEdges G B + 6) (hk : 1 ≤ k) (bad : ¬Rainbow.Graph.Universal X G k (8 * k)) :
+  Rainbow.Cone.Centre A G c ∧
+      Rainbow.Cone.Centre B G c ∧ Rainbow.Defect.Leaves G (A.erase c) ∧ Rainbow.Defect.Leaves G (B.erase c) ∨
+    Rainbow.Overlap.Mixed G A B c
+'Rainbow.Overlap.block_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.glued_boundary.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B : Finset W} {c : W}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (inter : A ∩ B = {c})
+  (sep : ∀ x ∈ A.erase c, ∀ y ∈ B.erase c, ¬G x y) (ha : 3 ≤ A.card) (hb : 3 ≤ B.card)
+  (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6) (db : 4 * B.card ≤ Rainbow.Graph.twiceEdges G B + 6)
+  (exception : ¬Rainbow.Overlap.Mixed G A B c) :
+  Rainbow.Overlap.Decides G (A ∪ B) (Rainbow.Defect.Leaves G ((A ∪ B).erase c))
+'Rainbow.Overlap.glued_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.rigid_boundary.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {A B : Finset W} {c : W}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (inter : A ∩ B = {c})
+  (sep : ∀ x ∈ A.erase c, ∀ y ∈ B.erase c, ¬G x y) (ha : 3 ≤ A.card) (hb : 3 ≤ B.card)
+  (da : 4 * A.card ≤ Rainbow.Graph.twiceEdges G A + 6) (db : 4 * B.card ≤ Rainbow.Graph.twiceEdges G B + 6)
+  (ra : ∀ (i : W), Rainbow.Cone.Centre A G i → Rainbow.Cone.Centre A G c → i = c)
+  (rb : ∀ (i : W), Rainbow.Cone.Centre B G i → Rainbow.Cone.Centre B G c → i = c)
+  (fa : Rainbow.Cone.Centre A G c → Rainbow.Defect.Leaves G (A.erase c))
+  (fb : Rainbow.Cone.Centre B G c → Rainbow.Defect.Leaves G (B.erase c)) :
+  Rainbow.Overlap.Decides G (A ∪ B) (Rainbow.Cone.Centre A G c ∧ Rainbow.Cone.Centre B G c)
+'Rainbow.Overlap.rigid_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.example_linear :
+  Rainbow.Defect.LinearGrowth Rainbow.Overlap.Example.G Rainbow.Overlap.Example.X ∧
+    (∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal Rainbow.Overlap.Example.X Rainbow.Overlap.Example.G k (2 * k)) ∧
+      ¬∃ (r : Rainbow.Overlap.Example.V → ℕ) (M : Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop),
+          Rainbow.Overlap.Back Rainbow.Overlap.Example.X Rainbow.Overlap.Example.G r M
+'Rainbow.Overlap.example_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.sym (s : Bool) (x y : Rainbow.Overlap.Example.V) (g : Rainbow.Overlap.Variants.G s x y) :
+  Rainbow.Overlap.Variants.G s y x
+'Rainbow.Overlap.Variants.sym' depends on axioms: [propext]
+Rainbow.Overlap.Variants.loop (s : Bool) (i : Rainbow.Overlap.Example.V) : ¬Rainbow.Overlap.Variants.G s i i
+'Rainbow.Overlap.Variants.loop' depends on axioms: [propext]
+Rainbow.Overlap.Variants.data (s : Bool) :
+  Rainbow.Graph.twiceEdges (Rainbow.Overlap.Variants.G s) Rainbow.Overlap.Example.X = 28 ∧
+    Rainbow.Graph.twiceEdges (Rainbow.Overlap.Variants.G s) Rainbow.Overlap.Example.A = 14 ∧
+      Rainbow.Graph.twiceEdges (Rainbow.Overlap.Variants.G s) Rainbow.Overlap.Example.B = 14 ∧
+        (∀ (i : Rainbow.Overlap.Example.V),
+            Rainbow.Cone.Centre Rainbow.Overlap.Example.A (Rainbow.Overlap.Variants.G s) i ↔ i = 6) ∧
+          (∀ (i : Rainbow.Overlap.Example.V),
+              Rainbow.Cone.Centre Rainbow.Overlap.Example.B (Rainbow.Overlap.Variants.G s) i ↔
+                i = 8 ∨ s = true ∧ i = 7) ∧
+            ∀ x ∈ Rainbow.Overlap.Example.A.erase 8,
+              ∀ y ∈ Rainbow.Overlap.Example.B.erase 8, ¬Rainbow.Overlap.Variants.G s x y
+'Rainbow.Overlap.Variants.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.branches (s : Bool) :
+  Rainbow.Overlap.OverlapCut (Rainbow.Overlap.Variants.G s) Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Variants.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.back (s : Bool) :
+  ∃ (r : Rainbow.Overlap.Example.V → ℕ) (M : Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop),
+    Rainbow.Overlap.Back Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G s) r M
+'Rainbow.Overlap.Variants.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.no_slot :
+  ¬∃ (s : Rainbow.Overlap.Example.V → Bool) (r : Rainbow.Overlap.Example.V → ℕ),
+      Rainbow.Joint.Slot Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G false) s r
+'Rainbow.Overlap.Variants.no_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.linear :
+  Rainbow.Defect.LinearGrowth (Rainbow.Overlap.Variants.G false) Rainbow.Overlap.Example.X ∧
+    ∀ (k : ℕ), 1 ≤ k → Rainbow.Graph.Universal Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G false) k (8 * k)
+'Rainbow.Overlap.Variants.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.slots :
+  Rainbow.Joint.Slot Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G true) Rainbow.Overlap.Example.side Fin.val
+'Rainbow.Overlap.Variants.slots' depends on axioms: [propext, Quot.sound]
+Rainbow.Overlap.Variants.ordered :
+  Rainbow.Graph.OrderedSplit Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G true)
+'Rainbow.Overlap.Variants.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.unresolved_test :
+  ¬Rainbow.Overlap.Positive (Rainbow.Overlap.Variants.G true) Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Variants.unresolved_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rainbow.Overlap.Variants.remaining :
+  Rainbow.Overlap.Mixed (Rainbow.Overlap.Variants.G true) Rainbow.Overlap.Example.A Rainbow.Overlap.Example.B 8 ∧
+    Rainbow.Overlap.OverlapCut (Rainbow.Overlap.Variants.G true) Rainbow.Overlap.Example.X ∧
+      (∃ (r : Rainbow.Overlap.Example.V → ℕ) (M : Rainbow.Overlap.Example.V → Rainbow.Overlap.Example.V → Prop),
+          Rainbow.Overlap.Back Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G true) r M) ∧
+        Rainbow.Graph.OrderedSplit Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G true) ∧
+          (∃ (s : Rainbow.Overlap.Example.V → Bool) (r : Rainbow.Overlap.Example.V → ℕ),
+              Rainbow.Joint.Slot Rainbow.Overlap.Example.X (Rainbow.Overlap.Variants.G true) s r) ∧
+            ¬Rainbow.Overlap.Positive (Rainbow.Overlap.Variants.G true) Rainbow.Overlap.Example.X
+'Rainbow.Overlap.Variants.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS transitive axiom audit for 1417 declarations, union [propext, Classical.choice, Quot.sound]
+$ lean -j1 -DwarningAsError=true --run Replay.lean
+Rainbow.Basic  22 declarations
+Rainbow.Counts  29 declarations
+Rainbow.Spines  36 declarations
+Rainbow.SpineDegree  10 declarations
+Rainbow.Tips  11 declarations
+Rainbow.Depth  30 declarations
+Rainbow.Concentration  20 declarations
+Rainbow.ForkDepth  3 declarations
+Rainbow.DoubleView  25 declarations
+Rainbow.Profiles  17 declarations
+Rainbow.Selection  9 declarations
+Rainbow.EmbedDefs  37 declarations
+Rainbow.EmbedRings  11 declarations
+Rainbow.Embed  19 declarations
+Rainbow.Trail  38 declarations
+Rainbow.EmbedGraph  63 declarations
+Rainbow.Star  24 declarations
+Rainbow.Peel  14 declarations
+Rainbow.Return  19 declarations
+Rainbow.Harmonic  5 declarations
+Rainbow.Delete  17 declarations
+Rainbow.Finite  8 declarations
+Rainbow.UpperPlan  12 declarations
+Rainbow.UpperCuts  46 declarations
+Rainbow.UpperSplit  20 declarations
+Rainbow.UpperPotential  3 declarations
+Rainbow.UpperGrowth  35 declarations
+Rainbow.Upper  2 declarations
+Rainbow.Budget  50 declarations
+Rainbow.Realize  28 declarations
+Rainbow.Threshold  15 declarations
+Rainbow.Graph  18 declarations
+Rainbow.AnyBudget  7 declarations
+Rainbow.Simultaneous  4 declarations
+Rainbow.Quota  28 declarations
+Rainbow.ClearDefs  2 declarations
+Rainbow.TwoEmbed  12 declarations
+Rainbow.ForcePairs  24 declarations
+Rainbow.Saturation  30 declarations
+Rainbow.Clearing  26 declarations
+Rainbow.Deficit  55 declarations
+Rainbow.Rectangle  25 declarations
+  identical theorem Rainbow.Cuts.spend.eq_1
+Rainbow.Unequal  15 declarations
+Rainbow.RowShares  8 declarations
+Rainbow.BookGraph  31 declarations
+Rainbow.Packing  12 declarations
+Rainbow.Shield  12 declarations
+Rainbow.Charges  15 declarations
+Rainbow.Payments  17 declarations
+Rainbow.Paired  13 declarations
+Rainbow.PaintRows  6 declarations
+Rainbow.Nested  24 declarations
+Rainbow.Criteria  4 declarations
+Rainbow.LinearLower  10 declarations
+Rainbow.Ordered  15 declarations
+Rainbow.Forcing  15 declarations
+Rainbow.DeficitTest  7 declarations
+Rainbow.Boundary  17 declarations
+Rainbow.Reverse  27 declarations
+Rainbow.Bridge  8 declarations
+Rainbow.Branches  18 declarations
+Rainbow.Roots  35 declarations
+Rainbow.Classification  25 declarations
+Rainbow.ReturnCut  14 declarations
+Rainbow.Maxima  10 declarations
+Rainbow.Gluing  15 declarations
+Rainbow.Slot  1 declarations
+Rainbow.GlueSlot  12 declarations
+Rainbow.Example  29 declarations
+Rainbow.Mirror  13 declarations
+Rainbow.Staircase  13 declarations
+Rainbow.Sync  13 declarations
+Rainbow.BridgeCase  12 declarations
+Rainbow.Blocks  14 declarations
+Rainbow.Variants  29 declarations
+Rainbow  0 declarations
+1418 entries, 1 identical repeats
+PASS kernel replay, 76 modules, 1417 declarations, 1123 theorem declarations
+SHA-256 of verification inputs
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+05cece61c2a1762ba7434fb16490c7939e12febe3cb909aa06e3b0debc1cfe9e  lakefile.toml
+5cce02b67552fa00f75fe1879b79b600adde0d5867784c4d32cb5eca2e1f3230  lake-manifest.json
+3449e4afdcd037a66de316963332cbf8e484b785614c7d62c9f8d6a34f2ad37a  Replay.lean
+b53cbc2dac9c27611b197bd629a21df1461dfe02b668e622d2da9abd688281b5  Audit.lean
+0af5cc682fe052dc6e065504b8752d4c04c69421d4a796f15b99786a3576675f  Rainbow.lean
+9faf700d56f9e33bb0c1cfc8dc0915f9d919f44c5b5fa340d9f022433950ac39  verify.py
+6fe680549c5f91f3674a8355ebd0b96be76718cc67ddc4f68d4c25d4fe60376d  Rainbow/AnyBudget.lean
+21c46da717f466a03f19e7d3ef266960a6e44fbf08c403047e5bd735713f73d5  Rainbow/Basic.lean
+374a87cae8a77f88b1835cc73331070525a193918dac9c9d4b31ac67b97755db  Rainbow/Blocks.lean
+06a0429e8f0011ef4d3ac0a87718a3b1704e8b2e36b52d844b2c89cf65f9b34f  Rainbow/BookGraph.lean
+89c42a497623128876ab8961adc285aa58b7bf85b0835f3ce8d411fcb6d46ea1  Rainbow/Boundary.lean
+102cb56fc81403424dbf574bceb14a9c66e13de34590544c1dcc3046f6924d7d  Rainbow/Branches.lean
+3d1bd4c9bf8d0f18851691fa2c57857de05d0d424c7be2581815535ffc9d362f  Rainbow/Bridge.lean
+e44efce0a578487ec4f506bf370436690a7ad3a31f022e60997adc492d6081b5  Rainbow/BridgeCase.lean
+6b60df27c24ae0b91ec1f2f63de96e1051d057f45140e8b19befdb68c9efe70a  Rainbow/Budget.lean
+c91517f0c1a494e30d0931a5c034763018afc0c4d19ec580d716b22028ec0b32  Rainbow/Charges.lean
+073a9166c9469da69dffe836ffd3a3475b90261464ffd8fcf33189f93f4015a5  Rainbow/Classification.lean
+2e336b26013a9a24aea5d796816c51e0f4f57a87725519e02518063822cbf750  Rainbow/ClearDefs.lean
+23256ba625216d022c02188b62f56dc11da778ac49fe54828ac169303fcb6357  Rainbow/Clearing.lean
+41f2e9c805e67cac649fe065435effde15e6157e5ba0aea5412038ead0c55aa0  Rainbow/Concentration.lean
+ada2bb4f9f1fa9ed01ffa8246460fddef11b8623cc43d9d2c5c038e4d2e96371  Rainbow/Counts.lean
+2781e34d82c683f411ffbbea6385b6db663c017daa2581e0d7d723047395db84  Rainbow/Criteria.lean
+22e298cebbb04655913e7626c738c9ea79eeb2de7bd1fba528638be1bb4a41a7  Rainbow/Deficit.lean
+1ae701db33b6909af24e696e025175dcef96c1f09f3f6e85a090aae903fbe02f  Rainbow/DeficitTest.lean
+2af99ce0010b6e86e64ca59168270eed28fd11e01d22bc251f49460f7ea4dbfe  Rainbow/Delete.lean
+c5eff6c78056fc15250926cc40fd85a1c5f6a063e46ee851965fb8c0702ef134  Rainbow/Depth.lean
+61a52de35d28b9db03f47d658afad38998127ccf58aa3459596d277125e3bf55  Rainbow/DoubleView.lean
+12b24a9c8ed4a020d58d2201298eec36defbbd62d74a4dce1e2aa0924752581a  Rainbow/Embed.lean
+e1b8f4297ee4c86a07ad3ba812765f37541d6ba304f758dac7f64f57a5aed77a  Rainbow/EmbedDefs.lean
+a247d96268d01689247138ed7eacaf333df37c51ce871b861719b4c28bec33ba  Rainbow/EmbedGraph.lean
+151a560dd861f72f8c7a902b0185615d3c26a5fd5a1d3f902ad35b7a2862a754  Rainbow/EmbedRings.lean
+f6727a783dbb04a946adbbc8a466771f3ea6fd45ffa886ca378e95cc07feee2e  Rainbow/Example.lean
+9611e1b2c73c2c4888c4e5a5099a1a7df01b6076ff3a2e6ff643cda0f8c09a11  Rainbow/Finite.lean
+60cf493e37fb421f1994f6d386a95e23ab9634a8338738ecc7e981674ab3025f  Rainbow/ForcePairs.lean
+a360e27b0ad5d2aecb7a10f05da1d26729bdeabfdbdc5104fe92ce45dc6b61c6  Rainbow/Forcing.lean
+1e821da753017036dbf7e3189532bedebc9d1884a55860e6a121c84922e16b40  Rainbow/ForkDepth.lean
+74e81c365fb7bdf09c41b4a122314af5d633af93457f9dc993d7aca441b86963  Rainbow/GlueSlot.lean
+97234f5565e2f8c42c52142732fb6789a09b0fbec6c742eadcf8e67fbea2bb94  Rainbow/Gluing.lean
+aa976e1f04d0564af47db41d312e573abc6814cdf8cbf55230f71400efcc8736  Rainbow/Graph.lean
+e087713f53b13fc574787c4bbbc8d599cd57134d9771fc5dc44261f78657e8ad  Rainbow/Harmonic.lean
+d77380dca693a02647e8c7264113cf41294e3ce82735865d27984f49f1df15f5  Rainbow/LinearLower.lean
+9eab94095f4ae14cfcc971af3cffeb944336cc026b9f69bae67d6fd296663204  Rainbow/Maxima.lean
+70ff456ecbb95fe8ad3ffa6f352746cbac46496829be3d44c5fcc15a4614b165  Rainbow/Mirror.lean
+6305e0362fd34c606112004dc942cb2c3262e0fdec8b4635df8de0cda9792d9b  Rainbow/Nested.lean
+d208b36c4f20f0e0c977d990727f4b2848464845e2133da08f0d5de09c62da2c  Rainbow/Ordered.lean
+a813435f02fb151d8be49573145e7079616063acb22e0be1089e82071fee87b3  Rainbow/Packing.lean
+0b0d16b0c717f70fe724abcd5934a94575f84f0905a8a23f9d59ab57075b9482  Rainbow/PaintRows.lean
+941f3f2ede8c969e15bc6f5fbcf188080c2ba48e28166f8a64e4f22f9ffb9d6b  Rainbow/Paired.lean
+bcb8df42ea5c42b131062e6f50b585f8d24ef67bf6c8bf99933a912f9c4d91ab  Rainbow/Payments.lean
+ab050d8d2cc5fc650ea9d67b20c204fccadb8e56bda74aa4a18f9c8d3ad48d0c  Rainbow/Peel.lean
+74a78d50e57e2958fa8c562da2fdd995ca20441c76d6dcf33535fd1a095ba65c  Rainbow/Profiles.lean
+1a88ca9494f63a1d65d1c833faf70e5c426a9933ff9253d4cd3ed4ce4f05ee64  Rainbow/Quota.lean
+799ab2a0e71acba1b1fe12852fc5dd75587752271368c0caf5208a938925d369  Rainbow/Realize.lean
+08066f0853a906d865cb69e2b271efb6b2cf4be36b6a8d12b463ff3ba6bcd15b  Rainbow/Rectangle.lean
+3c3b0b91c85c69cc2203e3320a323d5f460eae168d14bff6b46c964af0a6e85a  Rainbow/Return.lean
+f83d4d0c5dcef10213e9b07f77b3c1d3bb7bd90fb8369f12490d33129e73ce34  Rainbow/ReturnCut.lean
+49cd122ea59398b59b9fc659fca63508cbc3861caaccd5a32e0f7c4bff3d56ff  Rainbow/Reverse.lean
+2a7abc71fcdbb942aeeb20765da57de6bd95f3a05bdc298a4b5448e5abf09c29  Rainbow/Roots.lean
+778446446b4da7d678a5b5550a9915c03e9ba17d7a6a59c8be83dad2bc6d3ec3  Rainbow/RowShares.lean
+8f420b362865393990c88f9622470e094ffd039d8e833ee8eff2bbd78be0007b  Rainbow/Saturation.lean
+ef618a50f27569fa239f85ce1c7ed2a8c9bbeb5799e0a23bcdc2ad6b24469b00  Rainbow/Selection.lean
+e54706de856b5a5b5464923800448786604a9d0a786c9c3da473f97d75697da8  Rainbow/Shield.lean
+9f5be641fece8c239bcb298d4d2be93d3c786114f66b6071a1737d597bf9234a  Rainbow/Simultaneous.lean
+b02936ac792c8f0b02b9affcd34213c28e5dd73b4408248e76715ad1331f572e  Rainbow/Slot.lean
+858f7fff8ddd5eb373d3984f7f63af22eac8a6780226a8f5e610450b27fa0225  Rainbow/SpineDegree.lean
+63bae055dd5d7cf2f9dfd2885267f3e3a03b36e3f18f744db66b90f0b406974b  Rainbow/Spines.lean
+e04a18f308c8400c4ef8118f39eb01c96c02af987a4414b001c02a60929c38c4  Rainbow/Staircase.lean
+c8bd0f10d614394a81fd7282d92101dd8958bba09a1ac480c391fe10d8bd39a6  Rainbow/Star.lean
+c32192c0ef5ec9d40c141e5504a8c6dce347e0040786052cb5f10c6b8607e4f3  Rainbow/Sync.lean
+51607165162336e441626f909df092af4c7d8a942047809dcc88c31555f4f692  Rainbow/Threshold.lean
+202a8cf387c43453695cf1ac19258a38c34cb3bedd608b8afd3e53b2df52e8f2  Rainbow/Tips.lean
+9a794bcc7a204d04e56c8b7dc204252507c0baa14cc433ba0c2ff5eb92116e26  Rainbow/Trail.lean
+24e989f972f66d17d6ac7b93064e2838b61053d2f92f00cab71d516e55dcafaf  Rainbow/TwoEmbed.lean
+2f59e0e83b76352866256de4fa470e72a09f9d448d25781869792c18fdab4587  Rainbow/Unequal.lean
+179ed6a423b68c27657c1bf6425baed768490e41d7bc018c475cb7bcb9bb550c  Rainbow/Upper.lean
+c20415250b104a47ecd7133314e5a23217b5ef388199c616217c9812baec8464  Rainbow/UpperCuts.lean
+6f50200df9c45ab837c80531ac91db2a324e00a5a1c02fd50d1d764fc50aae92  Rainbow/UpperGrowth.lean
+6c9a632ec69f5207558147103587b9cdc8b43eef51c9defa92cdfe1118798e36  Rainbow/UpperPlan.lean
+d1cf461dac0a90dae978bf75a4021cee45bd0d0ec729248e4e55daac160711c4  Rainbow/UpperPotential.lean
+42f709f0f384dfb2e95985402bd3596e5616f6892acd2da7b3d3603e7783357b  Rainbow/UpperSplit.lean
+ed8d8be3e6134af0f50cee37dd058db3bbd2349079ab5d14c25bee38a4105f72  Rainbow/Variants.lean
+PASS all checks

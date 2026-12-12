@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" role="img">
+<title>Three one-vertex unions on vertices 0 through 8</title>
+<desc>Vertex 8 joins the pieces. The left path and its centre 6 stay fixed.</desc>
+<rect width="1080" height="300" fill="#f5f7f8"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#183448">
+<g transform="translate(0 0)">
+<text x="180" y="38" text-anchor="middle" font-size="19" font-weight="600" fill="#183448">A   Two path ends</text>
+<path d="M36 176L84 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M84 176L132 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M132 176L180 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L36 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L84 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L132 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L180 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M324 176L276 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M276 176L228 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M228 176L180 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M265 83L324 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M265 83L276 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M265 83L228 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M265 83L180 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<circle cx="36" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="36" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">0</text>
+<circle cx="84" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="84" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">1</text>
+<circle cx="132" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="132" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">2</text>
+<circle cx="324" cy="176" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="324" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">3</text>
+<circle cx="276" cy="176" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="276" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">4</text>
+<circle cx="228" cy="176" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="228" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">5</text>
+<circle cx="95" cy="83" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="95" y="88" text-anchor="middle" font-size="14" font-weight="600" fill="white">6</text>
+<circle cx="265" cy="83" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="265" y="88" text-anchor="middle" font-size="14" font-weight="600" fill="white">7</text>
+<circle cx="180" cy="176" r="14" fill="#183448" stroke="white" stroke-width="2"/>
+<text x="180" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">8</text>
+<text x="180" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="#183448">Linear   ·   2k cutoff</text>
+</g>
+<g transform="translate(360 0)">
+<path d="M0 23V277" stroke="#c3d1d8"/>
+<text x="180" y="38" text-anchor="middle" font-size="19" font-weight="600" fill="#183448">B   End and centre</text>
+<path d="M36 176L84 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M84 176L132 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M132 176L180 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L36 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L84 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L132 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L180 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M180 176L210 78" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M180 176L274 92" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M180 176L316 138" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M180 176L314 197" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M210 78L274 92" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M274 92L316 138" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M316 138L314 197" fill="none" stroke="#936024" stroke-width="2.3"/>
+<circle cx="36" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="36" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">0</text>
+<circle cx="84" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="84" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">1</text>
+<circle cx="132" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="132" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">2</text>
+<circle cx="210" cy="78" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="210" y="83" text-anchor="middle" font-size="14" font-weight="600" fill="white">3</text>
+<circle cx="274" cy="92" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="274" y="97" text-anchor="middle" font-size="14" font-weight="600" fill="white">4</text>
+<circle cx="316" cy="138" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="316" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="white">5</text>
+<circle cx="95" cy="83" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="95" y="88" text-anchor="middle" font-size="14" font-weight="600" fill="white">6</text>
+<circle cx="314" cy="197" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="314" y="202" text-anchor="middle" font-size="14" font-weight="600" fill="white">7</text>
+<circle cx="180" cy="176" r="14" fill="#183448" stroke="white" stroke-width="2"/>
+<text x="180" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">8</text>
+<text x="180" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="#183448">Linear   ·   8k cutoff</text>
+</g>
+<g transform="translate(720 0)">
+<path d="M0 23V277" stroke="#c3d1d8"/>
+<text x="180" y="38" text-anchor="middle" font-size="19" font-weight="600" fill="#183448">C   End and book</text>
+<path d="M36 176L84 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M84 176L132 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M132 176L180 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L36 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L84 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L132 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M95 83L180 176" fill="none" stroke="#316b82" stroke-width="2.3"/>
+<path d="M180 176L243 77" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M180 176L251 135" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M180 176L242 212" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M180 176L322 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M243 77L322 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M251 135L322 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<path d="M242 212L322 176" fill="none" stroke="#936024" stroke-width="2.3"/>
+<circle cx="36" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="36" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">0</text>
+<circle cx="84" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="84" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">1</text>
+<circle cx="132" cy="176" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="132" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">2</text>
+<circle cx="243" cy="77" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="243" y="82" text-anchor="middle" font-size="14" font-weight="600" fill="white">3</text>
+<circle cx="251" cy="135" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="251" y="140" text-anchor="middle" font-size="14" font-weight="600" fill="white">4</text>
+<circle cx="242" cy="212" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="242" y="217" text-anchor="middle" font-size="14" font-weight="600" fill="white">5</text>
+<circle cx="95" cy="83" r="14" fill="#206680" stroke="white" stroke-width="2"/>
+<text x="95" y="88" text-anchor="middle" font-size="14" font-weight="600" fill="white">6</text>
+<circle cx="322" cy="176" r="14" fill="#945618" stroke="white" stroke-width="2"/>
+<text x="322" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">7</text>
+<circle cx="180" cy="176" r="14" fill="#183448" stroke="white" stroke-width="2"/>
+<text x="180" y="181" text-anchor="middle" font-size="14" font-weight="600" fill="white">8</text>
+<text x="180" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="#183448">Order unresolved</text>
+</g>
+</g>
+</svg>
